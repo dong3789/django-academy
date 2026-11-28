@@ -367,6 +367,14 @@
    "file": "day-046.md",
    "title": "핵심 API·화면 다듬기: 함께하는 목표를 실제로 돌리는 날",
    "cs": "면접용: get_queryset 범위 제한 vs has_object_permission·목록/생성엔 object 권한 없음·404로 존재 숨기기·BOLA/IDOR(OWASP API 1위)·Subquery로 my_role 붙이기·secrets vs random·token_urlsafe·default=함수·초대 토큰 해시 저장·compare_digest·TimestampSigner·get_or_create 경쟁과 UniqueConstraint·201 vs 200·update_or_create 멱등·서버가 정하는 날짜·Mass Assignment·화면 친화 응답·에러 모양 통일·Idempotency-Key·PUT vs POST 멱등·RFC 9457·localdate와 시간대·낙관적 UI"
+  },
+  {
+   "day": 47,
+   "week": 10,
+   "track": "포트폴리오",
+   "file": "day-047.md",
+   "title": "성능 튜닝·부하테스트: Goals를 일부러 두드려 보는 날",
+   "cs": "면접용: 평균의 함정·p50/p95/p99·SLO(RPS와 함께)·꼬리 지연 증폭(fan-out)·백분위수는 평균 불가·히스토그램·coordinated omission·Locust HttpUser·@task 가중치·wait_time·램프업·리틀의 법칙·무릎(knee)·포화·load/stress/spike/soak·DEBUG=False·운영 수준 데이터·open vs closed 모델·워커 수 산정·측정→가설→하나만 고치기→재측정·django_assert_num_queries·debug-toolbar/silk·annotate+Subquery·JOIN 합계 부풀림·Prefetch+select_related·암달의 법칙·py-spy·pg_stat_statements·EXPLAIN ANALYZE·복합 인덱스 순서·캐시는 마지막"
   }
  ],
  "quizzes": [

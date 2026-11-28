@@ -1418,8 +1418,47 @@ def day46():
         fr.append(im)
     save("day46-perm.gif", fr, 1800)
 
+def day47():
+    fr = []
+    T = "부하를 올리면: 처리량은 멈추고 지연이 튄다"
+    # (사용자 수, RPS, p95 ms)
+    data = [(10, 20, 80), (50, 80, 90),
+            (100, 120, 250), (150, 120, 1800)]
+    caps = ["1. 10명: 여유, 요청 오는 대로 처리",
+            "2. 50명: RPS도 같이 오름 (정상)",
+            "3. 100명: RPS 오름이 둔해짐",
+            "4. 150명: RPS 그대로, p95 폭등 = 포화",
+            "→ 무릎(knee) 직전이 지금의 한계"]
+    base, top = 230, 70
+    for k, cap in enumerate(caps):
+        im, d = canvas(T, cap)
+        d.text((14, 44), "■ RPS", font=FS, fill=ACC)
+        d.text((90, 44), "■ p95(ms)", font=FS, fill=OK)
+        d.line((20, base, 460, base), fill=DIM, width=2)
+        n = min(k + 1, 4)
+        for i in range(n):
+            u, rps, p95 = data[i]
+            x = 40 + i * 110
+            h1 = (base - top) * rps / 130
+            h2 = (base - top) * min(p95, 1900) / 1900
+            d.rectangle((x, base - h1, x + 30, base),
+                        fill=ACC)
+            c = WARN if p95 > 1000 else OK
+            if k == 4 and i == 2:
+                c = (255, 220, 90)
+            d.rectangle((x + 36, base - h2,
+                         x + 66, base), fill=c)
+            d.text((x + 2, base - h1 - 20), str(rps),
+                   font=FS, fill=ACC)
+            d.text((x + 36, base - h2 - 20), str(p95),
+                   font=FS, fill=c)
+            d.text((x + 8, base + 4), f"{u}명",
+                   font=FS, fill=DIM)
+        fr.append(im)
+    save("day47-load.gif", fr, 1800)
+
 import sys
 FNS = {f.__name__: f for f in
-       (day1, day2_list, day2_hash, day3, day4, day5, day6, day7, day8, day9, day10, day11, day12, day13, day14, day15, day16, day17, day18, day19, day20, day21, day22, day23, day24, day25, day26, day28, day29, day30, day31, day32, day33, day34, day35, day36, day37, day38, day39, day40, day41, day42, day43, day44, day45, day46)}
+       (day1, day2_list, day2_hash, day3, day4, day5, day6, day7, day8, day9, day10, day11, day12, day13, day14, day15, day16, day17, day18, day19, day20, day21, day22, day23, day24, day25, day26, day28, day29, day30, day31, day32, day33, day34, day35, day36, day37, day38, day39, day40, day41, day42, day43, day44, day45, day46, day47)}
 for name in (sys.argv[1:] or FNS):
     FNS[name]()
