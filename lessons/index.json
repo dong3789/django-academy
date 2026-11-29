@@ -375,6 +375,14 @@
    "file": "day-047.md",
    "title": "성능 튜닝·부하테스트: Goals를 일부러 두드려 보는 날",
    "cs": "면접용: 평균의 함정·p50/p95/p99·SLO(RPS와 함께)·꼬리 지연 증폭(fan-out)·백분위수는 평균 불가·히스토그램·coordinated omission·Locust HttpUser·@task 가중치·wait_time·램프업·리틀의 법칙·무릎(knee)·포화·load/stress/spike/soak·DEBUG=False·운영 수준 데이터·open vs closed 모델·워커 수 산정·측정→가설→하나만 고치기→재측정·django_assert_num_queries·debug-toolbar/silk·annotate+Subquery·JOIN 합계 부풀림·Prefetch+select_related·암달의 법칙·py-spy·pg_stat_statements·EXPLAIN ANALYZE·복합 인덱스 순서·캐시는 마지막"
+  },
+  {
+   "day": 48,
+   "week": 10,
+   "track": "포트폴리오",
+   "file": "day-048.md",
+   "title": "보안 점검(OWASP): Goals를 공격자 눈으로 훑는 날",
+   "cs": "면접용: 공격 표면 목록·OWASP Top 10:2025(A01 접근 통제·A02 설정 오류·A03 공급망·A05 인젝션·A07 인증 실패·A09 로깅)·API Top 10(BOLA·BOPLA·무제한 자원 소비·SSRF)·check --deploy·pip-audit·bandit·버전 문자열 비교 함정·해시 고정·SQL 인젝션 raw/extra vs 파라미터·식별자 화이트리스트·Trunc CVE-2022-34265·저장형/반사형/DOM XSS·autoescape·mark_safe vs format_html·|safe·json_script·nh3 정화·CSP(SECURE_CSP)·CORS credentials·ScopedRateThrottle·계정 기준 throttle·NUM_PROXIES와 X-Forwarded-For 위조·프록시 뒤 REMOTE_ADDR·Redis 카운터·PBKDF2/Argon2 해시 업그레이드·계정 열거·잠금 DoS·토큰은 URL 말고 본문·로그 마스킹 Filter·세션 CSRF vs 토큰 헤더·localStorage XSS vs httpOnly 쿠키·fail open(A10)"
   }
  ],
  "quizzes": [

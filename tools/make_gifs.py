@@ -1457,8 +1457,36 @@ def day47():
         fr.append(im)
     save("day47-load.gif", fr, 1800)
 
+def day48():
+    fr = []
+    T = "공격 하나, 방어선 하나"
+    st = [("q = \"' OR 1=1 --\"", "ORM 파라미터",
+           "그냥 글자로 검색 → 0건", OK, "A05 인젝션 (SQL)"),
+          ("제목 <script>…</script>", "템플릿 autoescape",
+           "&lt;script&gt; 로 표시", OK, "A05 인젝션 (XSS)"),
+          ("로그인 1000번 시도", "Throttle (Redis)",
+           "6번째부터 429", OK, "A07 인증 실패 · 무차별 대입"),
+          ("남의 사이트 폼이 POST", "CSRF 토큰",
+           "토큰 없음 → 403", OK, "A01 접근 통제 · CSRF"),
+          ("?token=… 이 로그에", "로그 마스킹",
+           "token=*** 로 기록", OK, "A09 로깅 · 민감정보 노출"),
+          ("requirements.txt", "pip-audit (CI)",
+           "취약 버전 → 빌드 실패", WARN, "A03 공급망 (취약 의존성)")]
+    for atk, guard, res, col, cat in st:
+        im, d = canvas(T, cat)
+        box(d, 14, 100, 180, 56, atk, (60, 40, 20),
+            WARN, f=FS)
+        arrow(d, 198, 128, 270, 128)
+        box(d, 274, 100, 190, 56, guard, (20, 50, 30),
+            OK, f=FS)
+        tw = d.textlength(res, font=F)
+        d.text(((W - tw) / 2, 190), res, font=F,
+               fill=col)
+        fr.append(im)
+    save("day48-owasp.gif", fr, 1800)
+
 import sys
 FNS = {f.__name__: f for f in
-       (day1, day2_list, day2_hash, day3, day4, day5, day6, day7, day8, day9, day10, day11, day12, day13, day14, day15, day16, day17, day18, day19, day20, day21, day22, day23, day24, day25, day26, day28, day29, day30, day31, day32, day33, day34, day35, day36, day37, day38, day39, day40, day41, day42, day43, day44, day45, day46, day47)}
+       (day1, day2_list, day2_hash, day3, day4, day5, day6, day7, day8, day9, day10, day11, day12, day13, day14, day15, day16, day17, day18, day19, day20, day21, day22, day23, day24, day25, day26, day28, day29, day30, day31, day32, day33, day34, day35, day36, day37, day38, day39, day40, day41, day42, day43, day44, day45, day46, day47, day48)}
 for name in (sys.argv[1:] or FNS):
     FNS[name]()
