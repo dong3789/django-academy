@@ -383,6 +383,14 @@
    "file": "day-048.md",
    "title": "보안 점검(OWASP): Goals를 공격자 눈으로 훑는 날",
    "cs": "면접용: 공격 표면 목록·OWASP Top 10:2025(A01 접근 통제·A02 설정 오류·A03 공급망·A05 인젝션·A07 인증 실패·A09 로깅)·API Top 10(BOLA·BOPLA·무제한 자원 소비·SSRF)·check --deploy·pip-audit·bandit·버전 문자열 비교 함정·해시 고정·SQL 인젝션 raw/extra vs 파라미터·식별자 화이트리스트·Trunc CVE-2022-34265·저장형/반사형/DOM XSS·autoescape·mark_safe vs format_html·|safe·json_script·nh3 정화·CSP(SECURE_CSP)·CORS credentials·ScopedRateThrottle·계정 기준 throttle·NUM_PROXIES와 X-Forwarded-For 위조·프록시 뒤 REMOTE_ADDR·Redis 카운터·PBKDF2/Argon2 해시 업그레이드·계정 열거·잠금 DoS·토큰은 URL 말고 본문·로그 마스킹 Filter·세션 CSRF vs 토큰 헤더·localStorage XSS vs httpOnly 쿠키·fail open(A10)"
+  },
+  {
+   "day": 49,
+   "week": 10,
+   "track": "포트폴리오",
+   "file": "day-049.md",
+   "title": "회고·README·포트폴리오화: Goals를 3분 안에 설득하는 날",
+   "cs": "면접용: README는 소개 페이지(무엇·왜→그림→숫자→실행)·면접관의 저장소 읽는 순서·커밋 로그·mermaid 아키텍처·ERD와 제약 한 줄·CI 배지·결과 칸(p95·RPS·쿼리 수·OWASP 점검)·Known limitations·히스토리 속 비밀 폐기·gitleaks·한 명령 실행(Makefile·docker compose)·.env.example와 env_file 누락·fail fast·package.json scripts vs Makefile·pyproject.toml·잠금 파일·멱등 seed(get_or_create)·DEBUG 가드·ADR(맥락·결정·결과·포기한 것)·Superseded·Nygard/MADR·트레이드오프·KPT 회고·STAR·전후 숫자·감소율 vs 배수·1분/3분 피치·꼬리 질문(어떻게 쟀나)·'제가'로 말하기·세션 vs JWT 선택 답변 틀"
   }
  ],
  "quizzes": [

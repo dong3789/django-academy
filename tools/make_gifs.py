@@ -1485,8 +1485,34 @@ def day48():
         fr.append(im)
     save("day48-owasp.gif", fr, 1800)
 
+def day49():
+    fr = []
+    T = "리뷰어가 README를 읽는 3분"
+    secs = ["한 줄 소개 · 데모", "아키텍처 · ERD",
+            "결과 (p95 · 쿼리 수)", "make demo 실행",
+            "tests/ · CI 배지 · 커밋"]
+    caps = ["0~10초: 무엇을·왜 만들었나?",
+            "10~30초: 어떻게 생겼나?",
+            "30~60초: 얼마나 잘 되나? 숫자로",
+            "1~2분: 명령 하나로 돌아가나?",
+            "2~3분: 테스트·기록이 믿을 만한가?"]
+    for k, cap in enumerate(caps):
+        im, d = canvas(T, cap)
+        for i, t in enumerate(secs):
+            on = i == k
+            col = (31, 58, 95) if on else BOX
+            out = ACC if on else DIM
+            tc = FG if on or i < k else DIM
+            box(d, 60, 48 + i * 42, 360, 34, t, col,
+                out, tc, FS)
+            if i < k:
+                d.text((430, 54 + i * 42), "✓",
+                       font=F, fill=OK)
+        fr.append(im)
+    save("day49-readme.gif", fr, 1800)
+
 import sys
 FNS = {f.__name__: f for f in
-       (day1, day2_list, day2_hash, day3, day4, day5, day6, day7, day8, day9, day10, day11, day12, day13, day14, day15, day16, day17, day18, day19, day20, day21, day22, day23, day24, day25, day26, day28, day29, day30, day31, day32, day33, day34, day35, day36, day37, day38, day39, day40, day41, day42, day43, day44, day45, day46, day47, day48)}
+       (day1, day2_list, day2_hash, day3, day4, day5, day6, day7, day8, day9, day10, day11, day12, day13, day14, day15, day16, day17, day18, day19, day20, day21, day22, day23, day24, day25, day26, day28, day29, day30, day31, day32, day33, day34, day35, day36, day37, day38, day39, day40, day41, day42, day43, day44, day45, day46, day47, day48, day49)}
 for name in (sys.argv[1:] or FNS):
     FNS[name]()
