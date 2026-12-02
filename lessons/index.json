@@ -399,6 +399,14 @@
    "file": "day-050.md",
    "title": "확장성: 수평/수직·무상태: Goals 서버를 3대로 늘리는 날",
    "cs": "면접용: 수직(scale up) vs 수평(scale out)·천장과 SPOF·로드 밸런서(라운드 로빈·최소 연결·해시)·L4 vs L7·헬스 체크 liveness/readiness·오토스케일·graceful shutdown·gunicorn 워커 vs 서버 대수·PM2 cluster·무상태 서버·세션 db/cached_db/signed_cookies·express-session MemoryStore·업로드는 오브젝트 스토리지(django-storages·STORAGES)·LocMemCache 무효화 함정·앱 안 스케줄러 N번 실행·beat replicas=1·스티키 세션의 단점·12-Factor(무상태 프로세스·동시성·폐기 가능성·로그 stdout)·숨은 상태(전역 카운터·locmem throttle·SECRET_KEY 불일치)·JWT와 상태·max_connections=워커×스레드×대수·CONN_MAX_AGE 양면·CONN_HEALTH_CHECKS·psycopg 3 풀·PgBouncer 트랜잭션 모드 제약·암달의 법칙·리틀의 법칙으로 연결 수 추정·읽기 복제본"
+  },
+  {
+   "day": 51,
+   "week": 11,
+   "track": "시스템 디자인",
+   "file": "day-051.md",
+   "title": "DB 복제·샤딩·읽기 분산: Goals의 DB를 나눠 드는 날",
+   "cs": "면접용: primary/replica·WAL 스트리밍 복제·동기 vs 비동기 vs semi-sync(synchronous_commit)·복제 지연(replication lag)·pg_stat_replication replay_lag·failover·promote·split-brain·fencing·Patroni·RDS Multi-AZ·CAP·PACELC·DATABASE_ROUTERS(db_for_read·db_for_write·allow_relation·allow_migrate)·using()·Sequelize replication·read-your-writes·sticky-after-write(쿠키+미들웨어+contextvars·AsyncLocalStorage)·트랜잭션 안 읽기 함정·select_for_update는 primary·단조 읽기(monotonic reads)·TEST MIRROR·LSN 기반 읽기(pg_last_wal_replay_lsn)·샤딩·샤드 키(owner_id)·해시/범위/디렉터리 샤딩·mod N 재분배 75%·일관된 해싱·가상 노드·논리 샤드(Instagram)·Snowflake·UUIDv7·샤드 간 JOIN·트랜잭션·집계·뜨거운 샤드·파티셔닝(PARTITION BY RANGE)·수직 분할·Citus·Vitess·확장 순서(쿼리→캐시→replica→파티셔닝→샤딩)"
   }
  ],
  "quizzes": [
