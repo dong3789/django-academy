@@ -407,6 +407,14 @@
    "file": "day-051.md",
    "title": "DB 복제·샤딩·읽기 분산: Goals의 DB를 나눠 드는 날",
    "cs": "면접용: primary/replica·WAL 스트리밍 복제·동기 vs 비동기 vs semi-sync(synchronous_commit)·복제 지연(replication lag)·pg_stat_replication replay_lag·failover·promote·split-brain·fencing·Patroni·RDS Multi-AZ·CAP·PACELC·DATABASE_ROUTERS(db_for_read·db_for_write·allow_relation·allow_migrate)·using()·Sequelize replication·read-your-writes·sticky-after-write(쿠키+미들웨어+contextvars·AsyncLocalStorage)·트랜잭션 안 읽기 함정·select_for_update는 primary·단조 읽기(monotonic reads)·TEST MIRROR·LSN 기반 읽기(pg_last_wal_replay_lsn)·샤딩·샤드 키(owner_id)·해시/범위/디렉터리 샤딩·mod N 재분배 75%·일관된 해싱·가상 노드·논리 샤드(Instagram)·Snowflake·UUIDv7·샤드 간 JOIN·트랜잭션·집계·뜨거운 샤드·파티셔닝(PARTITION BY RANGE)·수직 분할·Citus·Vitess·확장 순서(쿼리→캐시→replica→파티셔닝→샤딩)"
+  },
+  {
+   "day": 52,
+   "week": 11,
+   "track": "시스템 디자인",
+   "file": "day-052.md",
+   "title": "메시지 큐·이벤트 기반: Goals 체크인을 이벤트로 흘리는 날",
+   "cs": "면접용: 작업 큐(명령·경쟁 소비) vs 이벤트(사실·pub/sub·fan-out)·결합도·장애 격리·부하 평탄화·EventEmitter vs Django Signal(동기·프로세스 내)·Redis Streams(XADD·XREADGROUP·XACK·소비자 그룹·XPENDING·XAUTOCLAIM·MAXLEN)·RabbitMQ vs Kafka vs Redis Streams·로그형 보존·재생·offset·얇은 vs 두꺼운 이벤트(event-carried state transfer)·스키마 버전·at-most/at-least/exactly-once·Kafka EOS의 한계·ack는 처리 뒤·멱등 소비자(ProcessedEvent 유일 제약·IntegrityError)·조회 후 처리 경쟁·순서는 파티션 안에서만·파티션 키·crc32 vs hash() PYTHONHASHSEED·독 메시지·DLQ·consumer lag·이중 쓰기 문제·유령 이벤트·on_commit의 유실·트랜잭셔널 아웃박스·릴레이·select_for_update(skip_locked)·CDC(Debezium·WAL 논리 복제)·2PC·결과적 일관성·상관 id·이벤트 소싱·CQRS"
   }
  ],
  "quizzes": [
@@ -444,6 +452,11 @@
    "week": 7,
    "file": "quiz-week-07.md",
    "title": "7주차 퀴즈 · async·배포·ERD 설계 (Day 39~45)"
+  },
+  {
+   "week": 8,
+   "file": "quiz-week-08.md",
+   "title": "8주차 퀴즈 · API 다듬기·성능·보안·확장·이벤트 (Day 46~52)"
   }
  ],
  "exams": [
