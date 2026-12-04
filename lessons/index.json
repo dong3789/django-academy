@@ -415,6 +415,14 @@
    "file": "day-052.md",
    "title": "메시지 큐·이벤트 기반: Goals 체크인을 이벤트로 흘리는 날",
    "cs": "면접용: 작업 큐(명령·경쟁 소비) vs 이벤트(사실·pub/sub·fan-out)·결합도·장애 격리·부하 평탄화·EventEmitter vs Django Signal(동기·프로세스 내)·Redis Streams(XADD·XREADGROUP·XACK·소비자 그룹·XPENDING·XAUTOCLAIM·MAXLEN)·RabbitMQ vs Kafka vs Redis Streams·로그형 보존·재생·offset·얇은 vs 두꺼운 이벤트(event-carried state transfer)·스키마 버전·at-most/at-least/exactly-once·Kafka EOS의 한계·ack는 처리 뒤·멱등 소비자(ProcessedEvent 유일 제약·IntegrityError)·조회 후 처리 경쟁·순서는 파티션 안에서만·파티션 키·crc32 vs hash() PYTHONHASHSEED·독 메시지·DLQ·consumer lag·이중 쓰기 문제·유령 이벤트·on_commit의 유실·트랜잭셔널 아웃박스·릴레이·select_for_update(skip_locked)·CDC(Debezium·WAL 논리 복제)·2PC·결과적 일관성·상관 id·이벤트 소싱·CQRS"
+  },
+  {
+   "day": 53,
+   "week": 11,
+   "track": "시스템 디자인",
+   "file": "day-053.md",
+   "title": "설계 실습: URL 단축기 — Goals 공유 링크를 짧게 만드는 날",
+   "cs": "면접용: 요구사항(기능/비기능)·봉투 뒷면 계산·읽기:쓰기 100:1·피크 rps·저장 용량·base62·62^7 코드 공간·id→base62 vs 해시 자르기 vs 랜덤·열거 공격·secrets vs random·유일 제약+IntegrityError 재시도·atomic 세이브포인트·생일 문제·Hashids/Sqids·Feistel·범위 할당·Snowflake·KGS(SKIP LOCKED)·301 vs 302 vs 307/308·브라우저 캐시·cache-aside·negative caching·블룸 필터·핫 키·2단 캐시·CDN·클릭 이벤트 배치 집계·핫 로우 락 경합·HyperLogLog·code 기준 샤딩·보조 인덱스·피싱·open redirect·get_or_create 경쟁 조건"
   }
  ],
  "quizzes": [

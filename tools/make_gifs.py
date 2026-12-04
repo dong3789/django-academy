@@ -1616,8 +1616,30 @@ def day52():
         fr.append(im)
     save("day52-fanout.gif", fr, 1800)
 
+def day53():
+    fr = []
+    T = "짧은 코드, 어떻게 만들까"
+    st = [("id", [("1000", "g8"), ("1001", "g9"), ("1002", "ga")], OK, "1. id→base62: 충돌 0, 짧다"),
+          ("id", [("1000", "g8"), ("1001", "g9"), ("1002", "ga")], WARN, "2. 하지만 다음 코드가 뻔하다(열거)"),
+          ("hash", [("url A", "3fK9x2b"), ("url B", "3fK9x2b"), ("url C", "Zq81mPe")], WARN, "3. 해시 자르기: 다른 URL끼리 충돌"),
+          ("rand", [("1", "fBiwIbP"), ("2", "2evIz6A"), ("3", "Qx9pT0r")], OK, "4. 랜덤+유일 제약: 추측 불가"),
+          ("rand", [("1", "fBiwIbP"), ("2", "fBiwIbP"), ("2'", "Lm4sV8c")], OK, "5. 겹치면 IntegrityError → 다시 뽑기")]
+    for kind, rows, col, cap in st:
+        im, d = canvas(T, cap)
+        label = {"id": "DB id", "hash": "긴 URL", "rand": "시도"}[kind]
+        d.text((40, 52), label, font=FS, fill=DIM)
+        d.text((300, 52), "코드", font=FS, fill=DIM)
+        for i, (a, b) in enumerate(rows):
+            y = 78 + i * 60
+            box(d, 30, y, 130, 42, a)
+            arrow(d, 166, y + 21, 280, y + 21)
+            bad = (col == WARN and (kind == "id" or i < 2)) or (kind == "rand" and i == 1 and rows[1][0] == "2" and rows[1][1] == rows[0][1])
+            box(d, 290, y, 160, 42, b, (60, 30, 20) if bad else BOX, WARN if bad else OK)
+        fr.append(im)
+    save("day53-codegen.gif", fr, 1900)
+
 import sys
 FNS = {f.__name__: f for f in
-       (day1, day2_list, day2_hash, day3, day4, day5, day6, day7, day8, day9, day10, day11, day12, day13, day14, day15, day16, day17, day18, day19, day20, day21, day22, day23, day24, day25, day26, day28, day29, day30, day31, day32, day33, day34, day35, day36, day37, day38, day39, day40, day41, day42, day43, day44, day45, day46, day47, day48, day49, day50, day51, day52)}
+       (day1, day2_list, day2_hash, day3, day4, day5, day6, day7, day8, day9, day10, day11, day12, day13, day14, day15, day16, day17, day18, day19, day20, day21, day22, day23, day24, day25, day26, day28, day29, day30, day31, day32, day33, day34, day35, day36, day37, day38, day39, day40, day41, day42, day43, day44, day45, day46, day47, day48, day49, day50, day51, day52, day53)}
 for name in (sys.argv[1:] or FNS):
     FNS[name]()
