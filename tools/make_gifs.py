@@ -1638,8 +1638,53 @@ def day53():
         fr.append(im)
     save("day53-codegen.gif", fr, 1900)
 
+def day54():
+    fr = []
+    T = "피드: 쓸 때 퍼뜨릴까, 읽을 때 모을까"
+    st = [("push", 0, "1. 푸시: 체크인 → 팔로워 인박스에 복사"),
+          ("push", 1, "2. 피드 열기 = 내 인박스만 읽기 (빠름)"),
+          ("celeb", 0, "3. 셀럽(팔로워 1000만) → 복사 폭발"),
+          ("pull", 0, "4. 풀: 열 때 팔로우한 사람 글을 모음"),
+          ("hyb", 0, "5. 하이브리드: 보통은 푸시, 셀럽만 풀")]
+    for kind, k, cap in st:
+        im, d = canvas(T, cap)
+        if kind in ("push", "celeb"):
+            star = kind == "celeb"
+            box(d, 20, 112, 110, 46, "셀럽" if star else "민지",
+                (60, 30, 20) if star else BOX, WARN if star else ACC)
+            for j in range(3):
+                y = 50 + j * 66
+                box(d, 330, y, 130, 44, f"인박스 {j + 1}",
+                    out=WARN if star else OK)
+                arrow(d, 130, 135, 326, y + 22,
+                      WARN if star else OK)
+            if star:
+                d.text((200, 230), "× 10,000,000", font=F, fill=WARN)
+            if k == 1:
+                d.text((338, 238), "← 나는 여기만 읽음", font=FS, fill=OK)
+        elif kind == "pull":
+            for j, nm in enumerate(["민지", "준호", "셀럽"]):
+                y = 50 + j * 66
+                box(d, 20, y, 110, 44, nm, out=ACC)
+                arrow(d, 130, y + 22, 326, 135, ACC)
+            box(d, 330, 112, 130, 46, "내 피드", out=OK)
+            d.text((180, 236), "열 때마다 모아서 정렬", font=FS, fill=DIM)
+        else:
+            box(d, 20, 60, 110, 44, "민지", out=OK)
+            arrow(d, 130, 82, 196, 82, OK)
+            box(d, 200, 60, 110, 44, "내 인박스", out=OK)
+            box(d, 20, 170, 110, 44, "셀럽",
+                (60, 30, 20), WARN)
+            arrow(d, 310, 82, 356, 128, OK)
+            arrow(d, 130, 192, 356, 150, WARN)
+            box(d, 360, 112, 100, 50, "병합", out=ACC)
+            d.text((170, 200), "읽을 때 풀", font=FS, fill=WARN)
+        fr.append(im)
+    save("day54-feed.gif", fr, 1900)
+
+
 import sys
 FNS = {f.__name__: f for f in
-       (day1, day2_list, day2_hash, day3, day4, day5, day6, day7, day8, day9, day10, day11, day12, day13, day14, day15, day16, day17, day18, day19, day20, day21, day22, day23, day24, day25, day26, day28, day29, day30, day31, day32, day33, day34, day35, day36, day37, day38, day39, day40, day41, day42, day43, day44, day45, day46, day47, day48, day49, day50, day51, day52, day53)}
+       (day1, day2_list, day2_hash, day3, day4, day5, day6, day7, day8, day9, day10, day11, day12, day13, day14, day15, day16, day17, day18, day19, day20, day21, day22, day23, day24, day25, day26, day28, day29, day30, day31, day32, day33, day34, day35, day36, day37, day38, day39, day40, day41, day42, day43, day44, day45, day46, day47, day48, day49, day50, day51, day52, day53, day54)}
 for name in (sys.argv[1:] or FNS):
     FNS[name]()
