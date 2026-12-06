@@ -1682,9 +1682,43 @@ def day54():
         fr.append(im)
     save("day54-feed.gif", fr, 1900)
 
+def day55():
+    fr = []
+    T = "GIL: 마이크는 하나"
+    st = [("cpu", 0, "1. CPU 작업: 스레드 1만 실행 중"),
+          ("cpu", 1, "2. 스레드 2로 교대 — 동시에는 못 함"),
+          ("cpu", 2, "3. 4개여도 결국 한 줄로 차례차례"),
+          ("io", 0, "4. I/O: 응답 기다리는 동안 GIL 반납"),
+          ("proc", 0, "5. 프로세스: 각자 GIL → 코어 전부 사용")]
+    for kind, k, cap in st:
+        im, d = canvas(T, cap)
+        for j in range(3):
+            y = 56 + j * 64
+            lab = ("프로세스 " if kind == "proc" else "스레드 ") + str(j + 1)
+            d.text((14, y + 12), lab, font=FS, fill=FG)
+            for t in range(5):
+                x = 110 + t * 70
+                if kind == "cpu":
+                    on = (t % 3 == j) and t <= k + 2
+                    col, out, txt = ((20, 50, 30), OK, "실행") if on else (BOX, DIM, "")
+                elif kind == "io":
+                    on = (t + j) % 3 == 0
+                    col, out, txt = ((20, 50, 30), OK, "실행") if on else ((40, 40, 60), ACC, "대기")
+                else:
+                    col, out, txt = (20, 50, 30), OK, "실행"
+                box(d, x, y, 64, 44, txt, col, out, f=FS)
+        if kind == "proc":
+            d.text((330, 32), "GIL × 3", font=FS, fill=OK)
+        elif kind == "io":
+            d.text((300, 32), "대기 중엔 남이 실행", font=FS, fill=ACC)
+        else:
+            d.text((350, 32), "GIL × 1", font=FS, fill=WARN)
+        fr.append(im)
+    save("day55-gil.gif", fr, 1900)
+
 
 import sys
 FNS = {f.__name__: f for f in
-       (day1, day2_list, day2_hash, day3, day4, day5, day6, day7, day8, day9, day10, day11, day12, day13, day14, day15, day16, day17, day18, day19, day20, day21, day22, day23, day24, day25, day26, day28, day29, day30, day31, day32, day33, day34, day35, day36, day37, day38, day39, day40, day41, day42, day43, day44, day45, day46, day47, day48, day49, day50, day51, day52, day53, day54)}
+       (day1, day2_list, day2_hash, day3, day4, day5, day6, day7, day8, day9, day10, day11, day12, day13, day14, day15, day16, day17, day18, day19, day20, day21, day22, day23, day24, day25, day26, day28, day29, day30, day31, day32, day33, day34, day35, day36, day37, day38, day39, day40, day41, day42, day43, day44, day45, day46, day47, day48, day49, day50, day51, day52, day53, day54, day55)}
 for name in (sys.argv[1:] or FNS):
     FNS[name]()

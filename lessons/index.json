@@ -431,6 +431,14 @@
    "file": "day-054.md",
    "title": "설계 실습: 피드/알림 — 친구의 달성 소식을 내 피드에 띄우는 날",
    "cs": "면접용: 요구사항·규모 추정·팬아웃(쓰기 증폭 200배)·fan-out on write(푸시) vs on read(풀)·셀럽 문제·하이브리드·비활성 사용자 lazy 재구성·heapq.merge k-way 병합 O(n log k)·bulk_create batch_size·on_commit+Celery·Redis Sorted Set 인박스(ZADD·ZREVRANGE·ZREMRANGEBYRANK)·id만 저장·삭제/언팔/차단 읽기 필터·(created,id) 정렬·Snowflake·랭킹 2단계·owner_id 샤딩·Notification 인박스·read_at 인덱스·update() 일괄 읽음·offset vs 커서 페이지네이션·DRF CursorPagination·폴링 vs SSE vs WebSocket·Django Channels·채널 레이어 pub/sub·FCM/APNs·저장 먼저 전달은 best-effort·멱등 dedup_key·묶기(aggregation)·방해 금지·토큰 정리·파티션 DROP·exactly-once 불가"
+  },
+  {
+   "day": 55,
+   "week": 12,
+   "track": "면접 대비",
+   "file": "day-055.md",
+   "title": "Python 면접 질문 총정리 — Goals를 만들며 쓴 파이썬을 답변으로 묶는 날",
+   "cs": "면접용: 변수=이름표·가변 기본 인자 함정(None sentinel)·얕은/깊은 복사(copy·deepcopy vs 스프레드·structuredClone)·is vs ==·작은 정수 캐싱·hashable·참조 카운트+세대별 GC·call by sharing·클로저 nonlocal·UnboundLocalError·데코레이터 functools.wraps·인자 받는 데코레이터 retry·이터레이터 프로토콜·제너레이터 지연 평가·islice chunked·itertools.batched·QuerySet.iterator·GIL·I/O vs CPU·ThreadPool/ProcessPool·asyncio 블로킹·Gunicorn/Celery prefork·레이스 컨디션 Lock·free-threaded 3.13+(PEP 703)·리스트 vs 튜플·dict 키 해시"
   }
  ],
  "quizzes": [
