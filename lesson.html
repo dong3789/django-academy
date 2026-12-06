@@ -93,7 +93,7 @@ fetch('lessons/index.json').then(r=>r.json()).then(idx=>{
  document.title=`Day ${day}: ${cur.title}`;
  if(L[i-1])prev.innerHTML=`<a href="?day=${L[i-1].day}">← Day ${L[i-1].day}</a>`;
  if(L[i+1])next.innerHTML=`<a href="?day=${L[i+1].day}">Day ${L[i+1].day} →</a>`;
- return fetch('lessons/'+cur.file).then(r=>r.text()).then(md=>{
+ return fetch('lessons/'+cur.file).then(r=>{if(!r.ok)throw new Error('not found');return r.text()}).then(md=>{
    content.innerHTML=marked.parse(md);
    enhancePythonRun();
    renderMermaid();
@@ -101,7 +101,7 @@ fetch('lessons/index.json').then(r=>r.json()).then(idx=>{
      if(!e.classList.contains('language-python-run')) hljs.highlightElement(e);
    });
  });
-});
+}).catch(()=>{content.textContent='레슨을 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.'});
 function renderMermaid(){
  if(!window.mermaid)return;
  const els=[];
