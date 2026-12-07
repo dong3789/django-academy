@@ -1717,8 +1717,42 @@ def day55():
     save("day55-gil.gif", fr, 1900)
 
 
+def day56():
+    fr = []
+    T = "Django 요청 생명주기 (양파)"
+    layers = ["Security", "Session", "Auth"]
+    st = [(0, "1. Gunicorn이 요청 → HttpRequest 생성"),
+          (1, "2. 미들웨어 바깥 → 안 (위에서 아래로)"),
+          (2, "3. URLconf가 경로 매칭 → 뷰 선택"),
+          (3, "4. 뷰: 인증·권한 → Serializer → ORM"),
+          (4, "5. 응답은 미들웨어를 역순으로 통과")]
+    for k, cap in st:
+        im, d = canvas(T, cap)
+        for i, name in enumerate(layers):
+            x = 20 + i * 34; y = 50 + i * 26
+            on = (k == 1) or (k == 4)
+            d.rounded_rectangle((x, y, 460 - i * 34, 250 - i * 26), 8,
+                                outline=(OK if on else DIM), width=2)
+            d.text((x + 8, y + 2), name, font=FS, fill=(OK if on else DIM))
+        box(d, 128, 136, 100, 40, "URL", (31, 58, 95) if k == 2 else BOX, ACC if k == 2 else DIM)
+        box(d, 252, 136, 100, 40, "View", (20, 50, 30) if k == 3 else BOX, OK if k == 3 else DIM)
+        if k == 0:
+            d.text((330, 30), "GET /api/goals/", font=FS, fill=WARN)
+        if k == 1:
+            arrow(d, 30, 40, 120, 150, WARN)
+        if k == 2:
+            arrow(d, 228, 156, 248, 156, WARN)
+        if k == 3:
+            d.text((250, 182), "DRF→DB", font=FS, fill=OK)
+        if k == 4:
+            arrow(d, 352, 160, 450, 40, WARN)
+            d.text((360, 30), "200 응답", font=FS, fill=WARN)
+        fr.append(im)
+    save("day56-lifecycle.gif", fr, 1900)
+
+
 import sys
 FNS = {f.__name__: f for f in
-       (day1, day2_list, day2_hash, day3, day4, day5, day6, day7, day8, day9, day10, day11, day12, day13, day14, day15, day16, day17, day18, day19, day20, day21, day22, day23, day24, day25, day26, day28, day29, day30, day31, day32, day33, day34, day35, day36, day37, day38, day39, day40, day41, day42, day43, day44, day45, day46, day47, day48, day49, day50, day51, day52, day53, day54, day55)}
+       (day1, day2_list, day2_hash, day3, day4, day5, day6, day7, day8, day9, day10, day11, day12, day13, day14, day15, day16, day17, day18, day19, day20, day21, day22, day23, day24, day25, day26, day28, day29, day30, day31, day32, day33, day34, day35, day36, day37, day38, day39, day40, day41, day42, day43, day44, day45, day46, day47, day48, day49, day50, day51, day52, day53, day54, day55, day56)}
 for name in (sys.argv[1:] or FNS):
     FNS[name]()

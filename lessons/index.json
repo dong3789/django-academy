@@ -439,6 +439,14 @@
    "file": "day-055.md",
    "title": "Python 면접 질문 총정리 — Goals를 만들며 쓴 파이썬을 답변으로 묶는 날",
    "cs": "면접용: 변수=이름표·가변 기본 인자 함정(None sentinel)·얕은/깊은 복사(copy·deepcopy vs 스프레드·structuredClone)·is vs ==·작은 정수 캐싱·hashable·참조 카운트+세대별 GC·call by sharing·클로저 nonlocal·UnboundLocalError·데코레이터 functools.wraps·인자 받는 데코레이터 retry·이터레이터 프로토콜·제너레이터 지연 평가·islice chunked·itertools.batched·QuerySet.iterator·GIL·I/O vs CPU·ThreadPool/ProcessPool·asyncio 블로킹·Gunicorn/Celery prefork·레이스 컨디션 Lock·free-threaded 3.13+(PEP 703)·리스트 vs 튜플·dict 키 해시"
+  },
+  {
+   "day": 56,
+   "week": 12,
+   "track": "면접 대비",
+   "file": "day-056.md",
+   "title": "Django/DRF 면접 질문 총정리 — Goals의 요청 한 번을 처음부터 끝까지 설명하는 날",
+   "cs": "면접용: 요청 생명주기(WSGI/ASGI→미들웨어→URLconf→뷰→응답 역순)·미들웨어 양파 구조·get_response·process_view/process_exception·미들웨어 순서(Session→Auth)·단락(short-circuit)·QuerySet 지연 평가·결과 캐시·N+1·select_related(JOIN, FK/1:1) vs prefetch_related(IN 쿼리, M2M/역방향)·Prefetch 객체·annotate Count·distinct·exists vs bool·assertNumQueries·debug-toolbar·F() 레이스 컨디션·select_for_update·transaction.atomic·on_commit·DRF initial(인증→권한→스로틀)·401 vs 403·Serializer 검증 순서(필드→validate_x→validate)·perform_create save(owner)·IDOR와 get_queryset 필터·has_object_permission 한계·SerializerMethodField N+1·ModelViewSet·Router·get_serializer_class·UniqueValidator 레이스·DB 유니크 제약"
   }
  ],
  "quizzes": [
