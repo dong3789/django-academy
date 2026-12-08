@@ -1750,9 +1750,38 @@ def day56():
         fr.append(im)
     save("day56-lifecycle.gif", fr, 1900)
 
+def day57():
+    fr = []
+    T = "goals.app 첫 요청: 왕복(RTT) 세기"
+    st = [("DNS", "1. DNS: goals.app → IP (캐시면 0)", 0),
+          ("SYN", "2. TCP SYN → SYN-ACK → ACK (1 RTT)", 1),
+          ("TLS", "3. TLS 1.3: 키 교환·인증서 (1 RTT)", 2),
+          ("GET", "4. HTTP GET /api/goals/ (1 RTT)", 3),
+          ("keep", "5. keep-alive: 다음 요청은 1 RTT만", 3)]
+    msgs = [("DNS 조회 (리졸버)", WARN), ("TCP 연결", ACC),
+            ("TLS 핸드셰이크", OK), ("GET → 200", FG)]
+    for tag, cap, k in st:
+        im, d = canvas(T, cap)
+        box(d, 20, 44, 90, 34, "브라우저", f=FS)
+        box(d, 370, 44, 90, 34, "서버", f=FS)
+        d.line((65, 80, 65, 250), fill=DIM, width=2)
+        d.line((415, 80, 415, 250), fill=DIM, width=2)
+        for i in range(k + 1):
+            if tag == "keep" and i < 3:
+                continue
+            name, col = msgs[i]
+            y = 96 + i * 38
+            arrow(d, 70, y, 410, y + 12, col)
+            arrow(d, 410, y + 18, 70, y + 30, col)
+            d.text((170, y - 14), name, font=FS, fill=col)
+        rtt = {"DNS": 0, "SYN": 1, "TLS": 2, "GET": 3, "keep": 1}[tag]
+        d.text((200, 52), f"누적 {rtt} RTT", font=FS, fill=WARN)
+        fr.append(im)
+    save("day57-handshake.gif", fr, 1900)
+
 
 import sys
 FNS = {f.__name__: f for f in
-       (day1, day2_list, day2_hash, day3, day4, day5, day6, day7, day8, day9, day10, day11, day12, day13, day14, day15, day16, day17, day18, day19, day20, day21, day22, day23, day24, day25, day26, day28, day29, day30, day31, day32, day33, day34, day35, day36, day37, day38, day39, day40, day41, day42, day43, day44, day45, day46, day47, day48, day49, day50, day51, day52, day53, day54, day55, day56)}
+       (day1, day2_list, day2_hash, day3, day4, day5, day6, day7, day8, day9, day10, day11, day12, day13, day14, day15, day16, day17, day18, day19, day20, day21, day22, day23, day24, day25, day26, day28, day29, day30, day31, day32, day33, day34, day35, day36, day37, day38, day39, day40, day41, day42, day43, day44, day45, day46, day47, day48, day49, day50, day51, day52, day53, day54, day55, day56, day57)}
 for name in (sys.argv[1:] or FNS):
     FNS[name]()

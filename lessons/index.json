@@ -447,6 +447,14 @@
    "file": "day-056.md",
    "title": "Django/DRF 면접 질문 총정리 — Goals의 요청 한 번을 처음부터 끝까지 설명하는 날",
    "cs": "면접용: 요청 생명주기(WSGI/ASGI→미들웨어→URLconf→뷰→응답 역순)·미들웨어 양파 구조·get_response·process_view/process_exception·미들웨어 순서(Session→Auth)·단락(short-circuit)·QuerySet 지연 평가·결과 캐시·N+1·select_related(JOIN, FK/1:1) vs prefetch_related(IN 쿼리, M2M/역방향)·Prefetch 객체·annotate Count·distinct·exists vs bool·assertNumQueries·debug-toolbar·F() 레이스 컨디션·select_for_update·transaction.atomic·on_commit·DRF initial(인증→권한→스로틀)·401 vs 403·Serializer 검증 순서(필드→validate_x→validate)·perform_create save(owner)·IDOR와 get_queryset 필터·has_object_permission 한계·SerializerMethodField N+1·ModelViewSet·Router·get_serializer_class·UniqueValidator 레이스·DB 유니크 제약"
+  },
+  {
+   "day": 57,
+   "week": 12,
+   "track": "면접 대비",
+   "file": "day-057.md",
+   "title": "DB·네트워크·OS 총정리 — Goals 서비스 밑바닥을 답변으로 묶는 날",
+   "cs": "면접용: 인덱스=정렬된 목차·이진 탐색 log n·B-tree 3~4단계·복합 인덱스 leftmost prefix·같다 조건→정렬 컬럼 순서·Meta.indexes·explain()·Seq Scan vs Index Scan·커버링 인덱스·부분 인덱스 condition·카디널리티·쓰기 비용·격리 수준(READ COMMITTED·REPEATABLE READ·SERIALIZABLE)·Dirty/Non-repeatable/Phantom read·write skew·MVCC·VACUUM·PostgreSQL vs InnoDB 기본값·직렬화 실패 재시도·DNS·TCP 3-way 핸드셰이크·TLS 1.2 vs 1.3 RTT·0-RTT replay·HTTP/1.1 vs 2(멀티플렉싱·HOL) vs 3(QUIC/UDP)·keep-alive·requests.Session 연결 풀·TIME_WAIT·TLS termination·SECURE_PROXY_SSL_HEADER·프로세스 vs 스레드·메모리 공유·컨텍스트 스위치·Gunicorn 워커 (2×CPU)+1·--threads·fork Copy-on-Write·--preload·Node cluster·libuv 스레드 풀·worker_threads·선점형 vs 협력형·Lock·Semaphore·데드락·IPC·전역 변수 상태 금지"
   }
  ],
  "quizzes": [
