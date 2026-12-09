@@ -1780,8 +1780,30 @@ def day57():
     save("day57-handshake.gif", fr, 1900)
 
 
+def day58():
+    fr = []
+    T = "슬라이딩 윈도우: 연속 3일 합"
+    mins = [30, 0, 45, 20, 60, 10, 50]
+    best = 0
+    for s in range(len(mins) - 2):
+        win = sum(mins[s:s + 3])
+        best = max(best, win)
+        cap = f"창 [{s}..{s+2}] 합 {win} · 최대 {best}"
+        im, d = canvas(T, cap)
+        for i, m in enumerate(mins):
+            x = 20 + i * 64
+            col = ACC if s <= i < s + 3 else DIM
+            box(d, x, 110, 56, 44, str(m), f=FS)
+            d.rectangle((x, 160, x + 56, 166), fill=col)
+        x0 = 16 + s * 64
+        d.rectangle((x0, 104, x0 + 64 * 3 - 4, 172),
+                    outline=WARN, width=3)
+        fr.append(im)
+    save("day58-window.gif", fr, 1500)
+
+
 import sys
 FNS = {f.__name__: f for f in
-       (day1, day2_list, day2_hash, day3, day4, day5, day6, day7, day8, day9, day10, day11, day12, day13, day14, day15, day16, day17, day18, day19, day20, day21, day22, day23, day24, day25, day26, day28, day29, day30, day31, day32, day33, day34, day35, day36, day37, day38, day39, day40, day41, day42, day43, day44, day45, day46, day47, day48, day49, day50, day51, day52, day53, day54, day55, day56, day57)}
+       (day1, day2_list, day2_hash, day3, day4, day5, day6, day7, day8, day9, day10, day11, day12, day13, day14, day15, day16, day17, day18, day19, day20, day21, day22, day23, day24, day25, day26, day28, day29, day30, day31, day32, day33, day34, day35, day36, day37, day38, day39, day40, day41, day42, day43, day44, day45, day46, day47, day48, day49, day50, day51, day52, day53, day54, day55, day56, day57, day58)}
 for name in (sys.argv[1:] or FNS):
     FNS[name]()
