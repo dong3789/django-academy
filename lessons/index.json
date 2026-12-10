@@ -463,6 +463,14 @@
    "file": "day-058.md",
    "title": "코딩테스트 모의 — Goals 데이터로 해시·투 포인터·힙",
    "cs": "면접용: 풀이 루틴(무식한 풀이→병목→패턴)·Two Sum O(n²)→O(n)·dict 평균 O(1)/최악 O(n)·hashable·시간↔공간 트레이드오프·정렬+투 포인터·슬라이딩 윈도우 O(n·k)→O(n)·가변 윈도우·음수 시 누적합+해시·heapq 최소 힙·nlargest·크기 k 힙 O(n log k)·heapify O(n)·스트림 top-k·Counter.most_common·JS Map/Set·JS 내장 힙 없음"
+  },
+  {
+   "day": 59,
+   "week": 12,
+   "track": "면접 대비",
+   "file": "day-059.md",
+   "title": "모의 면접·이력서 리뷰 — Goals 프로젝트를 2분 안에 설득하는 날",
+   "cs": "면접용: 이력서 bullet 공식(행동+기술+측정한 결과)·측정한 숫자만·bullet=면접 질문 목록·1페이지·README 링크·ATS 키워드·Node 경험 번역(Sequelize include↔select_related)·STAR 2분(약 600자)·행동이 절반·'제가' 주어·꼬리질문 사다리 4칸·트레이드오프 먼저 말하기·실패담 원인→수정→교훈·모를 때 인정→아는 것 연결→추론 표시·Signal.send 동기 호출·라이브 코딩 think-aloud·힌트 활용·역질문(코드 리뷰·팀의 기술 문제·첫 3개월)·평가표(기술 깊이·문제 해결·소통·협업)·'왜 Django?'·'가장 아쉬운 점'"
   }
  ],
  "quizzes": [
@@ -505,6 +513,11 @@
    "week": 8,
    "file": "quiz-week-08.md",
    "title": "8주차 퀴즈 · API 다듬기·성능·보안·확장·이벤트 (Day 46~52)"
+  },
+  {
+   "week": 9,
+   "file": "quiz-week-09.md",
+   "title": "9주차 퀴즈 · 설계 실습·면접 총정리 (Day 53~59)"
   }
  ],
  "exams": [

@@ -1802,8 +1802,33 @@ def day58():
     save("day58-window.gif", fr, 1500)
 
 
+def day59():
+    fr = []
+    T = "꼬리질문 사다리: 한 칸씩 깊이"
+    qs = [("1칸", "왜 select_related?", "Day 56"),
+          ("2칸", "prefetch와 차이는?", "Day 56"),
+          ("3칸", "인덱스는 탔나?", "Day 57"),
+          ("4칸", "데이터가 100배면?", "Day 51")]
+    for n in range(len(qs) + 1):
+        cap = ("프로젝트 소개 2분 (STAR)" if n == 0
+               else f"{qs[n-1][0]} 버팀 → 근거: {qs[n-1][2]}")
+        if n == len(qs):
+            cap = "4칸까지 버티면 '진짜 해 봤다'"
+        im, d = canvas(T, cap)
+        for i, (lv, q, _) in enumerate(qs):
+            x, y = 20 + i * 30, 52 + i * 46
+            on = i < n
+            box(d, x, y, 330, 38, f"{lv} · {q}",
+                (31, 58, 95) if on else BOX,
+                ACC if on else DIM, FG if on else DIM, FS)
+            if on:
+                d.text((x + 340, y + 8), "✓", font=F, fill=OK)
+        fr.append(im)
+    save("day59-ladder.gif", fr, 1500)
+
+
 import sys
 FNS = {f.__name__: f for f in
-       (day1, day2_list, day2_hash, day3, day4, day5, day6, day7, day8, day9, day10, day11, day12, day13, day14, day15, day16, day17, day18, day19, day20, day21, day22, day23, day24, day25, day26, day28, day29, day30, day31, day32, day33, day34, day35, day36, day37, day38, day39, day40, day41, day42, day43, day44, day45, day46, day47, day48, day49, day50, day51, day52, day53, day54, day55, day56, day57, day58)}
+       (day1, day2_list, day2_hash, day3, day4, day5, day6, day7, day8, day9, day10, day11, day12, day13, day14, day15, day16, day17, day18, day19, day20, day21, day22, day23, day24, day25, day26, day28, day29, day30, day31, day32, day33, day34, day35, day36, day37, day38, day39, day40, day41, day42, day43, day44, day45, day46, day47, day48, day49, day50, day51, day52, day53, day54, day55, day56, day57, day58, day59)}
 for name in (sys.argv[1:] or FNS):
     FNS[name]()
