@@ -1827,8 +1827,29 @@ def day59():
     save("day59-ladder.gif", fr, 1500)
 
 
+def day60():
+    fr = []
+    T = "한 요청의 여행 (응답은 거꾸로)"
+    st = ["Nginx", "Gunicorn", "미들웨어", "URLconf", "뷰", "ORM", "DB"]
+    path = list(range(7)) + list(range(5, -1, -1))
+    for k, cur in enumerate(path):
+        back = k >= 7
+        cap = ("응답: 미들웨어를 거꾸로 통과" if back
+               else f"요청 → {st[cur]}")
+        im, d = canvas(T, cap)
+        for i, s in enumerate(st):
+            x, y = 14 + (i % 4) * 116, 70 + (i // 4) * 90
+            on = i == cur
+            box(d, x, y, 104, 44, s,
+                (31, 58, 95) if on else BOX,
+                (WARN if back else ACC) if on else DIM,
+                FG if on else DIM, FS)
+        fr.append(im)
+    save("day60-journey.gif", fr, 900)
+
+
 import sys
 FNS = {f.__name__: f for f in
-       (day1, day2_list, day2_hash, day3, day4, day5, day6, day7, day8, day9, day10, day11, day12, day13, day14, day15, day16, day17, day18, day19, day20, day21, day22, day23, day24, day25, day26, day28, day29, day30, day31, day32, day33, day34, day35, day36, day37, day38, day39, day40, day41, day42, day43, day44, day45, day46, day47, day48, day49, day50, day51, day52, day53, day54, day55, day56, day57, day58, day59)}
+       (day1, day2_list, day2_hash, day3, day4, day5, day6, day7, day8, day9, day10, day11, day12, day13, day14, day15, day16, day17, day18, day19, day20, day21, day22, day23, day24, day25, day26, day28, day29, day30, day31, day32, day33, day34, day35, day36, day37, day38, day39, day40, day41, day42, day43, day44, day45, day46, day47, day48, day49, day50, day51, day52, day53, day54, day55, day56, day57, day58, day59, day60)}
 for name in (sys.argv[1:] or FNS):
     FNS[name]()

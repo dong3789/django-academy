@@ -1,12 +1,12 @@
 {
   "field": "django",
   "goal": "Django·CS 취업 면접 통과 수준 (60일 커리큘럼)",
-  "updated": "2026-12-11",
-  "progress_pct": 98,
+  "updated": "2026-12-12",
+  "progress_pct": 100,
   "metrics": [
     {
       "name": "공개된 레슨",
-      "value": 59,
+      "value": 60,
       "unit": "/60일"
     }
   ],

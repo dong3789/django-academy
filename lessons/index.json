@@ -1,532 +1,540 @@
 {
- "lessons": [
-  {
-   "day": 1,
-   "week": 1,
-   "file": "day-001.md",
-   "title": "Django 설치 + Goals 앱 뼈대 + Python 최소 문법",
-   "track": "Goals Kickoff",
-   "cs": "면접용: venv·객체 모델은 접기"
-  },
-  {
-   "day": 2,
-   "week": 1,
-   "file": "day-002.md",
-   "title": "컬렉션: list/dict/set/tuple, 컴프리헨션",
-   "track": "Python 기초",
-   "cs": "배열·해시테이블 내부와 복잡도"
-  },
-  {
-   "day": 3,
-   "week": 1,
-   "file": "day-003.md",
-   "title": "함수·스코프·클로저, *args/**kwargs",
-   "track": "Python 기초",
-   "cs": "콜 스택·활성화 레코드와 클로저"
-  },
-  {
-   "day": 4,
-   "week": 1,
-   "file": "day-004.md",
-   "title": "클래스·던더 메서드·데이터클래스",
-   "track": "Python 기초",
-   "cs": "속성 탐색·__dict__ vs __slots__·C3 MRO"
-  },
-  {
-   "day": 5,
-   "week": 1,
-   "file": "day-005.md",
-   "title": "모듈/패키지·예외·파일 I/O + CS: 해시테이블 내부",
-   "track": "Python 기초",
-   "cs": "해시테이블 내부(충돌·부하율·amortized O(1))"
-  },
-  {
-   "day": 6,
-   "week": 2,
-   "file": "day-006.md",
-   "title": "이터레이터·제너레이터·yield from",
-   "track": "Python 심화",
-   "cs": "지연 평가·이터레이터 프로토콜"
-  },
-  {
-   "day": 7,
-   "week": 2,
-   "file": "day-007.md",
-   "title": "Goal 모델 + 추가/수정 Form",
-   "track": "Goals 앱",
-   "cs": "면접용: 마이그레이션 상태·폼 검증 순서·PRG/CSRF"
-  },
-  {
-   "day": 8,
-   "week": 2,
-   "file": "day-008.md",
-   "title": "템플릿 상속·대시보드 UI",
-   "track": "Goals 앱",
-   "cs": "면접용: 템플릿 컴파일·autoescape/XSS·block.super"
-  },
-  {
-   "day": 9,
-   "week": 2,
-   "file": "day-009.md",
-   "title": "로그인: 내 Goals만 보기",
-   "track": "Goals 앱",
-   "cs": "면접용: 세션 인증·비밀번호 해시·IDOR"
-  },
-  {
-   "day": 10,
-   "week": 2,
-   "file": "day-010.md",
-   "title": "간단 배포 맛보기 + 1·2주 회고",
-   "track": "Goals 앱",
-   "cs": "면접용: WSGI·DEBUG/SECRET_KEY·프록시 뒤 CSRF"
-  },
-  {
-   "day": 11,
-   "week": 3,
-   "file": "day-011.md",
-   "title": "요청 생명주기·settings 정리",
-   "track": "Goals 앱",
-   "cs": "면접용: HTTP/TCP·미들웨어 순서·settings 로딩"
-  },
-  {
-   "day": 12,
-   "week": 3,
-   "file": "day-012.md",
-   "title": "모델 관계: 태그(M2M)·체크인(FK)",
-   "track": "Goals 앱",
-   "cs": "면접용: on_delete·중간 테이블·through·N+1"
-  },
-  {
-   "day": 13,
-   "week": 3,
-   "file": "day-013.md",
-   "title": "마이그레이션 깊게: 데이터 옮기기·충돌 해결",
-   "track": "Goals 앱",
-   "cs": "면접용: 마이그레이션 그래프·expand/contract·--fake/squash"
-  },
-  {
-   "day": 14,
-   "week": 3,
-   "file": "day-014.md",
-   "title": "ORM으로 통계: QuerySet·F/Q·annotate",
-   "track": "Goals 앱",
-   "cs": "면접용: lazy 평가·경쟁 조건·GROUP BY/HAVING·JOIN 부풀림"
-  },
-  {
-   "day": 15,
-   "week": 3,
-   "file": "day-015.md",
-   "title": "URL 정리와 FBV vs CBV·제네릭 뷰",
-   "track": "Goals 앱",
-   "cs": "면접용: as_view·dispatch·Mixin 순서(MRO)·reverse_lazy"
-  },
-  {
-   "day": 16,
-   "week": 4,
-   "file": "day-016.md",
-   "title": "템플릿 심화: 커스텀 필터·태그와 컨텍스트 프로세서",
-   "track": "Goals 앱",
-   "cs": "면접용: 게으른 컨텍스트 값·mark_safe/format_html·DB 정규화(1NF~3NF)"
-  },
-  {
-   "day": 17,
-   "week": 4,
-   "file": "day-017.md",
-   "title": "Forms 검증 심화: clean 순서·add_error·3겹 방어",
-   "track": "Goals 앱",
-   "cs": "면접용: 검증 파이프라인·경쟁 조건(TOCTOU)·IntegrityError 처리"
-  },
-  {
-   "day": 18,
-   "week": 4,
-   "file": "day-018.md",
-   "title": "커스텀 User·권한·세션: 로그인은 어디에 저장될까",
-   "track": "Goals 앱",
-   "cs": "면접용: AbstractUser vs AbstractBaseUser·객체 권한·세션 고정·세션 vs JWT"
-  },
-  {
-   "day": 19,
-   "week": 4,
-   "file": "day-019.md",
-   "title": "Admin 커스터마이징: 목록·인라인·액션과 권한",
-   "track": "Goals 앱",
-   "cs": "면접용: Admin N+1(list_select_related)·raw_id/autocomplete·update()의 함정·Admin 보안"
-  },
-  {
-   "day": 20,
-   "week": 4,
-   "file": "day-020.md",
-   "title": "미들웨어·시그널: 모든 요청에 끼어들기, 그리고 언제 참을까",
-   "track": "Goals 앱",
-   "cs": "면접용: 미들웨어 순서·process_view·시그널의 숨은 제어 흐름·transaction.on_commit"
-  },
-  {
-   "day": 21,
-   "week": 5,
-   "file": "day-021.md",
-   "title": "DRF Serializer 심화: 중첩 응답과 검증",
-   "track": "Goals API",
-   "cs": "면접용: 중첩 쓰기·N+1·partial 검증·Mass Assignment·DRF가 clean()을 안 부르는 이유"
-  },
-  {
-   "day": 22,
-   "week": 5,
-   "file": "day-022.md",
-   "title": "APIView·ViewSet·Router: Goals API 열기",
-   "track": "Goals API",
-   "cs": "면접용: get_queryset과 IDOR·404 vs 403·믹스인 조합·@action과 get_object·ViewSet을 피할 때"
-  },
-  {
-   "day": 23,
-   "week": 5,
-   "file": "day-023.md",
-   "title": "인증: Session·Token·JWT로 \"누구세요?\" 답하기",
-   "track": "Goals API",
-   "cs": "면접용: 인증 vs 권한·CSRF·JWT 구조와 서명·폐기·블랙리스트·토큰 저장 위치·alg none"
-  },
-  {
-   "day": 24,
-   "week": 5,
-   "track": "Goals API",
-   "file": "day-024.md",
-   "title": "권한·Throttling·Pagination·Filtering: 해도 돼? 그리고 얼마나?",
-   "cs": "면접용: 객체 권한과 목록 보안·401 vs 403·스로틀 공유 캐시·OFFSET vs Cursor·COUNT 비용"
-  },
-  {
-   "day": 25,
-   "week": 5,
-   "file": "day-025.md",
-   "title": "API 버저닝·OpenAPI: 앱이 바뀌어도 옛 클라이언트가 안 깨지게",
-   "track": "Goals API",
-   "cs": "면접용: URL/헤더/쿼리 버저닝 트레이드오프·폐기 전략·OpenAPI docs-as-code·스키마 diff"
-  },
-  {
-   "day": 26,
-   "week": 6,
-   "file": "day-026.md",
-   "title": "N+1: select_related / prefetch_related",
-   "track": "ORM 최적화",
-   "cs": "면접용: JOIN 부풀림·Prefetch/to_attr·assertNumQueries·only/defer"
-  },
-  {
-   "day": 27,
-   "week": 6,
-   "file": "day-027.md",
-   "title": "인덱스와 EXPLAIN: 왜 이 쿼리가 느린지 읽는 법",
-   "track": "ORM 최적화",
-   "cs": "면접용: 인덱스 비용·선택도·leftmost prefix·커버링/부분 인덱스·EXPLAIN ANALYZE"
-  },
-  {
-   "day": 28,
-   "week": 6,
-   "file": "day-028.md",
-   "title": "트랜잭션·atomic·select_for_update: 함께 저장되거나 함께 취소되게",
-   "track": "ORM 최적화",
-   "cs": "면접용: ACID·WAL·SAVEPOINT·on_commit·비관적/낙관적 락·유니크 제약"
-  },
-  {
-   "day": 29,
-   "week": 6,
-   "file": "day-029.md",
-   "title": "격리수준·락·데드락: 동시에 일하는 트랜잭션끼리의 규칙",
-   "track": "ORM 최적화",
-   "cs": "면접용: MVCC·DB별 기본 격리수준·SSI 재시도·write skew·gap lock·Coffman 4조건"
-  },
-  {
-   "day": 30,
-   "week": 6,
-   "file": "day-030.md",
-   "title": "raw SQL·집계·bulk 연산: 많이, 빠르게, 안전하게",
-   "track": "ORM 최적화",
-   "cs": "면접용: annotate JOIN 부풀림·HAVING·bulk PK 반환·upsert·SQL 인젝션·식별자 화이트리스트"
-  },
-  {
-   "day": 31,
-   "week": 7,
-   "file": "day-031.md",
-   "title": "pytest·pytest-django 기초: 고칠 때마다 자동으로 확인하기",
-   "track": "테스트",
-   "cs": "면접용: assert rewriting·테스트 DB와 롤백 격리·transaction=True·on_commit 테스트·client vs RequestFactory·AAA"
-  },
-  {
-   "day": 32,
-   "week": 7,
-   "file": "day-032.md",
-   "title": "fixture·factory_boy: 테스트 준비물을 재사용하기",
-   "track": "테스트",
-   "cs": "면접용: fixture 실행·정리 순서(LIFO)·scope와 ScopeMismatch·autouse·build vs create·JSON fixture vs factory"
-  },
-  {
-   "day": 33,
-   "week": 7,
-   "file": "day-033.md",
-   "title": "API 테스트·모킹: 진짜 요청처럼, 가짜 외부 서비스로",
-   "track": "테스트",
-   "cs": "면접용: r.data vs r.json·force_authenticate vs credentials·401 vs 403·patch 위치·autospec·과한 모킹·on_commit 캡처"
-  },
-  {
-   "day": 34,
-   "week": 7,
-   "file": "day-034.md",
-   "title": "통합테스트·커버리지·CI: 테스트가 알아서 돌게",
-   "track": "테스트",
-   "cs": "면접용: 테스트 피라미드·flaky test·브랜치 커버리지·100%의 함정·뮤테이션 테스트·CI Postgres·makemigrations --check·브랜치 보호"
-  },
-  {
-   "day": 35,
-   "week": 7,
-   "file": "day-035.md",
-   "title": "TDD 실습 + 코딩테스트 맛보기: 테스트 먼저 쓰기",
-   "track": "테스트",
-   "cs": "면접용: Red-Green-Refactor·의존성 주입과 시간 고정(freezegun)·localdate·최장 연속 수열 O(n)·분할 상환 분석·시간/공간 맞바꿈"
-  },
-  {
-   "day": 36,
-   "week": 8,
-   "file": "day-036.md",
-   "title": "Redis·캐시 전략: 무거운 계산은 한 번만",
-   "track": "성능·인프라",
-   "cs": "면접용: cache-aside·write-through/back·TTL·on_commit 무효화·캐시 스탬피드·지터·관통·버전 키·cache_page 함정·Redis 원자성/LRU"
-  },
-  {
-   "day": 37,
-   "week": 8,
-   "file": "day-037.md",
-   "title": "Celery 아키텍처·브로커: 오래 걸리는 일은 뒤로",
-   "track": "성능·인프라",
-   "cs": "면접용: 작업 큐·프로듀서/브로커/워커/결과저장소·AsyncResult·ID만 넘기기·on_commit·early ack vs acks_late·at-least-once·prefetch·visibility timeout·Redis vs RabbitMQ"
-  },
-  {
-   "day": 38,
-   "week": 8,
-   "file": "day-038.md",
-   "title": "재시도·멱등성·beat: 실패해도, 두 번 돌아도, 정해진 시간에",
-   "track": "성능·인프라",
-   "cs": "면접용: 일시적 오류·지수 백오프·지터·thundering herd·max_retries 세는 법·멱등성·원자적 깃발(조건부 update/SET NX)·멱등 키·exactly-once 불가·아웃박스·beat 단일 실행·fan-out·expires"
-  },
-  {
-   "day": 39,
-   "week": 8,
-   "file": "day-039.md",
-   "title": "async views·Channels 개요: 기다림은 겹치고, 화면은 실시간으로",
-   "track": "성능·인프라",
-   "cs": "면접용: WSGI vs ASGI·이벤트 루프·gather/Promise.all·블로킹 함정·SynchronousOnlyOperation·async ORM(aget/async for)·sync_to_async/async_to_sync·thread_sensitive·동시성 vs 병렬성·WebSocket·consumer/group/channel layer·유실(at-most-once)·CSWSH·SSE/폴링"
-  },
-  {
-   "day": 40,
-   "week": 9,
-   "file": "day-040.md",
-   "title": "WSGI/ASGI·gunicorn 워커: runserver를 졸업하는 날",
-   "track": "성능·인프라",
-   "cs": "면접용: PEP 3333·callable·environ/start_response·WSGI 미들웨어·ASGI scope/receive/send·pre-fork·마스터/워커·2×코어+1·메모리 상한·GIL·preload/copy-on-write·HUP 무중단·sync/gthread/gevent/uvicorn 워커·timeout→502·max_requests·slow client·DB 연결 수"
-  },
-  {
-   "day": 41,
-   "week": 9,
-   "file": "day-041.md",
-   "title": "nginx·정적 파일: gunicorn 앞에 문지기를 세우는 날",
-   "track": "성능·인프라",
-   "cs": "면접용: 리버스 프록시·slow client·요청/응답 버퍼링·이벤트 루프(epoll)·X-Forwarded-For/Proto/Host·SECURE_PROXY_SSL_HEADER·TLS 종료·502 vs 504·collectstatic·STATIC_ROOT·alias vs root·ManifestStaticFilesStorage·캐시 버스팅·immutable·WhiteNoise·MEDIA_ROOT·client_max_body_size(413)·X-Accel-Redirect·internal·업로드 XSS·presigned URL"
-  },
-  {
-   "day": 42,
-   "week": 9,
-   "track": "성능·인프라",
-   "file": "day-042.md",
-   "title": "Docker·멀티스테이지·compose: Goals를 상자에 담는 날",
-   "cs": "면접용: 이미지 vs 컨테이너·레이어 캐시·줄 순서·.dockerignore·멀티스테이지·wheel·slim vs alpine(musl)·non-root USER·컨테이너 vs VM·namespace/cgroups·overlayfs·PID 1·exec form·SIGTERM·compose 네트워크·서비스 이름 DNS·depends_on vs healthcheck·named volume vs bind mount·migrate 일회성 작업·비밀값 주입·포트 노출"
-  },
-  {
-   "day": 43,
-   "week": 9,
-   "track": "성능·인프라",
-   "file": "day-043.md",
-   "title": "환경변수·보안·로깅: Goals를 운영 모드로 바꾸는 날",
-   "cs": "면접용: 12-Factor 설정·환경변수 문자열 함정·fail fast·SECRET_KEY 용도·SECRET_KEY_FALLBACKS·secrets 파일 마운트·DEBUG 정보 노출·ALLOWED_HOSTS·Host 헤더/재설정 링크 중독·check --deploy·SECURE_SSL_REDIRECT·쿠키 Secure·HSTS·리다이렉트 루프·CSRF_TRUSTED_ORIGINS·nosniff·X-Frame-Options·CSP·로그 레벨·구조화 로그·stdout·LOGGING dictConfig·요청 ID·contextvars·PII 마스킹·Sentry·RED 지표·healthz·liveness vs readiness·증상 기반 알림·SLO"
-  },
-  {
-   "day": 44,
-   "week": 9,
-   "track": "성능·인프라",
-   "file": "day-044.md",
-   "title": "클라우드 배포: Goals를 인터넷에 올리는 날",
-   "cs": "면접용: IaaS vs PaaS vs 컨테이너 서비스·0.0.0.0 바인딩·fly.toml·secrets·DATABASE_URL·CONN_MAX_AGE·연결 수 한계·PgBouncer·CONN_HEALTH_CHECKS·release 단계 migrate·동시 migrate 금지·두 버전 공존·expand/contract·AddIndexConcurrently·lock_timeout·DNS CNAME·Let's Encrypt·헬스체크 grace_period·롤링/블루그린/카나리·롤백(불변 이미지)·graceful shutdown·Cloudflare Flexible 리다이렉트 루프·L4 vs L7 헬스체크·AWS 구성(ALB·ECS Fargate·RDS·S3·Secrets Manager)"
-  },
-  {
-   "day": 45,
-   "week": 10,
-   "track": "포트폴리오",
-   "file": "day-045.md",
-   "title": "요구사항·ERD 재설계: Goals 설계도를 다시 그리는 날",
-   "cs": "면접용: 유저 스토리→엔티티·기능/비기능 요구사항·Crow's foot 카디널리티·사용자 시간대 날짜(시각은 UTC)·관계 승격(through 모델)·UniqueConstraint로 중복 방지·부분 유일 인덱스(owner 1명)·복합 PK vs 대리 키·정수 id vs UUIDv4/v7·열거 공격·정규화 1NF~BCNF·갱신 이상·비정규화 조건·F() 원자 갱신·CheckConstraint·on_delete CASCADE/PROTECT/SET_NULL·소프트 삭제 함정·filter 후 annotate JOIN 재사용·1:N→N:M 무중단 마이그레이션·apps.get_model"
-  },
-  {
-   "day": 46,
-   "week": 10,
-   "track": "포트폴리오",
-   "file": "day-046.md",
-   "title": "핵심 API·화면 다듬기: 함께하는 목표를 실제로 돌리는 날",
-   "cs": "면접용: get_queryset 범위 제한 vs has_object_permission·목록/생성엔 object 권한 없음·404로 존재 숨기기·BOLA/IDOR(OWASP API 1위)·Subquery로 my_role 붙이기·secrets vs random·token_urlsafe·default=함수·초대 토큰 해시 저장·compare_digest·TimestampSigner·get_or_create 경쟁과 UniqueConstraint·201 vs 200·update_or_create 멱등·서버가 정하는 날짜·Mass Assignment·화면 친화 응답·에러 모양 통일·Idempotency-Key·PUT vs POST 멱등·RFC 9457·localdate와 시간대·낙관적 UI"
-  },
-  {
-   "day": 47,
-   "week": 10,
-   "track": "포트폴리오",
-   "file": "day-047.md",
-   "title": "성능 튜닝·부하테스트: Goals를 일부러 두드려 보는 날",
-   "cs": "면접용: 평균의 함정·p50/p95/p99·SLO(RPS와 함께)·꼬리 지연 증폭(fan-out)·백분위수는 평균 불가·히스토그램·coordinated omission·Locust HttpUser·@task 가중치·wait_time·램프업·리틀의 법칙·무릎(knee)·포화·load/stress/spike/soak·DEBUG=False·운영 수준 데이터·open vs closed 모델·워커 수 산정·측정→가설→하나만 고치기→재측정·django_assert_num_queries·debug-toolbar/silk·annotate+Subquery·JOIN 합계 부풀림·Prefetch+select_related·암달의 법칙·py-spy·pg_stat_statements·EXPLAIN ANALYZE·복합 인덱스 순서·캐시는 마지막"
-  },
-  {
-   "day": 48,
-   "week": 10,
-   "track": "포트폴리오",
-   "file": "day-048.md",
-   "title": "보안 점검(OWASP): Goals를 공격자 눈으로 훑는 날",
-   "cs": "면접용: 공격 표면 목록·OWASP Top 10:2025(A01 접근 통제·A02 설정 오류·A03 공급망·A05 인젝션·A07 인증 실패·A09 로깅)·API Top 10(BOLA·BOPLA·무제한 자원 소비·SSRF)·check --deploy·pip-audit·bandit·버전 문자열 비교 함정·해시 고정·SQL 인젝션 raw/extra vs 파라미터·식별자 화이트리스트·Trunc CVE-2022-34265·저장형/반사형/DOM XSS·autoescape·mark_safe vs format_html·|safe·json_script·nh3 정화·CSP(SECURE_CSP)·CORS credentials·ScopedRateThrottle·계정 기준 throttle·NUM_PROXIES와 X-Forwarded-For 위조·프록시 뒤 REMOTE_ADDR·Redis 카운터·PBKDF2/Argon2 해시 업그레이드·계정 열거·잠금 DoS·토큰은 URL 말고 본문·로그 마스킹 Filter·세션 CSRF vs 토큰 헤더·localStorage XSS vs httpOnly 쿠키·fail open(A10)"
-  },
-  {
-   "day": 49,
-   "week": 10,
-   "track": "포트폴리오",
-   "file": "day-049.md",
-   "title": "회고·README·포트폴리오화: Goals를 3분 안에 설득하는 날",
-   "cs": "면접용: README는 소개 페이지(무엇·왜→그림→숫자→실행)·면접관의 저장소 읽는 순서·커밋 로그·mermaid 아키텍처·ERD와 제약 한 줄·CI 배지·결과 칸(p95·RPS·쿼리 수·OWASP 점검)·Known limitations·히스토리 속 비밀 폐기·gitleaks·한 명령 실행(Makefile·docker compose)·.env.example와 env_file 누락·fail fast·package.json scripts vs Makefile·pyproject.toml·잠금 파일·멱등 seed(get_or_create)·DEBUG 가드·ADR(맥락·결정·결과·포기한 것)·Superseded·Nygard/MADR·트레이드오프·KPT 회고·STAR·전후 숫자·감소율 vs 배수·1분/3분 피치·꼬리 질문(어떻게 쟀나)·'제가'로 말하기·세션 vs JWT 선택 답변 틀"
-  },
-  {
-   "day": 50,
-   "week": 11,
-   "track": "시스템 디자인",
-   "file": "day-050.md",
-   "title": "확장성: 수평/수직·무상태: Goals 서버를 3대로 늘리는 날",
-   "cs": "면접용: 수직(scale up) vs 수평(scale out)·천장과 SPOF·로드 밸런서(라운드 로빈·최소 연결·해시)·L4 vs L7·헬스 체크 liveness/readiness·오토스케일·graceful shutdown·gunicorn 워커 vs 서버 대수·PM2 cluster·무상태 서버·세션 db/cached_db/signed_cookies·express-session MemoryStore·업로드는 오브젝트 스토리지(django-storages·STORAGES)·LocMemCache 무효화 함정·앱 안 스케줄러 N번 실행·beat replicas=1·스티키 세션의 단점·12-Factor(무상태 프로세스·동시성·폐기 가능성·로그 stdout)·숨은 상태(전역 카운터·locmem throttle·SECRET_KEY 불일치)·JWT와 상태·max_connections=워커×스레드×대수·CONN_MAX_AGE 양면·CONN_HEALTH_CHECKS·psycopg 3 풀·PgBouncer 트랜잭션 모드 제약·암달의 법칙·리틀의 법칙으로 연결 수 추정·읽기 복제본"
-  },
-  {
-   "day": 51,
-   "week": 11,
-   "track": "시스템 디자인",
-   "file": "day-051.md",
-   "title": "DB 복제·샤딩·읽기 분산: Goals의 DB를 나눠 드는 날",
-   "cs": "면접용: primary/replica·WAL 스트리밍 복제·동기 vs 비동기 vs semi-sync(synchronous_commit)·복제 지연(replication lag)·pg_stat_replication replay_lag·failover·promote·split-brain·fencing·Patroni·RDS Multi-AZ·CAP·PACELC·DATABASE_ROUTERS(db_for_read·db_for_write·allow_relation·allow_migrate)·using()·Sequelize replication·read-your-writes·sticky-after-write(쿠키+미들웨어+contextvars·AsyncLocalStorage)·트랜잭션 안 읽기 함정·select_for_update는 primary·단조 읽기(monotonic reads)·TEST MIRROR·LSN 기반 읽기(pg_last_wal_replay_lsn)·샤딩·샤드 키(owner_id)·해시/범위/디렉터리 샤딩·mod N 재분배 75%·일관된 해싱·가상 노드·논리 샤드(Instagram)·Snowflake·UUIDv7·샤드 간 JOIN·트랜잭션·집계·뜨거운 샤드·파티셔닝(PARTITION BY RANGE)·수직 분할·Citus·Vitess·확장 순서(쿼리→캐시→replica→파티셔닝→샤딩)"
-  },
-  {
-   "day": 52,
-   "week": 11,
-   "track": "시스템 디자인",
-   "file": "day-052.md",
-   "title": "메시지 큐·이벤트 기반: Goals 체크인을 이벤트로 흘리는 날",
-   "cs": "면접용: 작업 큐(명령·경쟁 소비) vs 이벤트(사실·pub/sub·fan-out)·결합도·장애 격리·부하 평탄화·EventEmitter vs Django Signal(동기·프로세스 내)·Redis Streams(XADD·XREADGROUP·XACK·소비자 그룹·XPENDING·XAUTOCLAIM·MAXLEN)·RabbitMQ vs Kafka vs Redis Streams·로그형 보존·재생·offset·얇은 vs 두꺼운 이벤트(event-carried state transfer)·스키마 버전·at-most/at-least/exactly-once·Kafka EOS의 한계·ack는 처리 뒤·멱등 소비자(ProcessedEvent 유일 제약·IntegrityError)·조회 후 처리 경쟁·순서는 파티션 안에서만·파티션 키·crc32 vs hash() PYTHONHASHSEED·독 메시지·DLQ·consumer lag·이중 쓰기 문제·유령 이벤트·on_commit의 유실·트랜잭셔널 아웃박스·릴레이·select_for_update(skip_locked)·CDC(Debezium·WAL 논리 복제)·2PC·결과적 일관성·상관 id·이벤트 소싱·CQRS"
-  },
-  {
-   "day": 53,
-   "week": 11,
-   "track": "시스템 디자인",
-   "file": "day-053.md",
-   "title": "설계 실습: URL 단축기 — Goals 공유 링크를 짧게 만드는 날",
-   "cs": "면접용: 요구사항(기능/비기능)·봉투 뒷면 계산·읽기:쓰기 100:1·피크 rps·저장 용량·base62·62^7 코드 공간·id→base62 vs 해시 자르기 vs 랜덤·열거 공격·secrets vs random·유일 제약+IntegrityError 재시도·atomic 세이브포인트·생일 문제·Hashids/Sqids·Feistel·범위 할당·Snowflake·KGS(SKIP LOCKED)·301 vs 302 vs 307/308·브라우저 캐시·cache-aside·negative caching·블룸 필터·핫 키·2단 캐시·CDN·클릭 이벤트 배치 집계·핫 로우 락 경합·HyperLogLog·code 기준 샤딩·보조 인덱스·피싱·open redirect·get_or_create 경쟁 조건"
-  },
-  {
-   "day": 54,
-   "week": 11,
-   "track": "시스템 디자인",
-   "file": "day-054.md",
-   "title": "설계 실습: 피드/알림 — 친구의 달성 소식을 내 피드에 띄우는 날",
-   "cs": "면접용: 요구사항·규모 추정·팬아웃(쓰기 증폭 200배)·fan-out on write(푸시) vs on read(풀)·셀럽 문제·하이브리드·비활성 사용자 lazy 재구성·heapq.merge k-way 병합 O(n log k)·bulk_create batch_size·on_commit+Celery·Redis Sorted Set 인박스(ZADD·ZREVRANGE·ZREMRANGEBYRANK)·id만 저장·삭제/언팔/차단 읽기 필터·(created,id) 정렬·Snowflake·랭킹 2단계·owner_id 샤딩·Notification 인박스·read_at 인덱스·update() 일괄 읽음·offset vs 커서 페이지네이션·DRF CursorPagination·폴링 vs SSE vs WebSocket·Django Channels·채널 레이어 pub/sub·FCM/APNs·저장 먼저 전달은 best-effort·멱등 dedup_key·묶기(aggregation)·방해 금지·토큰 정리·파티션 DROP·exactly-once 불가"
-  },
-  {
-   "day": 55,
-   "week": 12,
-   "track": "면접 대비",
-   "file": "day-055.md",
-   "title": "Python 면접 질문 총정리 — Goals를 만들며 쓴 파이썬을 답변으로 묶는 날",
-   "cs": "면접용: 변수=이름표·가변 기본 인자 함정(None sentinel)·얕은/깊은 복사(copy·deepcopy vs 스프레드·structuredClone)·is vs ==·작은 정수 캐싱·hashable·참조 카운트+세대별 GC·call by sharing·클로저 nonlocal·UnboundLocalError·데코레이터 functools.wraps·인자 받는 데코레이터 retry·이터레이터 프로토콜·제너레이터 지연 평가·islice chunked·itertools.batched·QuerySet.iterator·GIL·I/O vs CPU·ThreadPool/ProcessPool·asyncio 블로킹·Gunicorn/Celery prefork·레이스 컨디션 Lock·free-threaded 3.13+(PEP 703)·리스트 vs 튜플·dict 키 해시"
-  },
-  {
-   "day": 56,
-   "week": 12,
-   "track": "면접 대비",
-   "file": "day-056.md",
-   "title": "Django/DRF 면접 질문 총정리 — Goals의 요청 한 번을 처음부터 끝까지 설명하는 날",
-   "cs": "면접용: 요청 생명주기(WSGI/ASGI→미들웨어→URLconf→뷰→응답 역순)·미들웨어 양파 구조·get_response·process_view/process_exception·미들웨어 순서(Session→Auth)·단락(short-circuit)·QuerySet 지연 평가·결과 캐시·N+1·select_related(JOIN, FK/1:1) vs prefetch_related(IN 쿼리, M2M/역방향)·Prefetch 객체·annotate Count·distinct·exists vs bool·assertNumQueries·debug-toolbar·F() 레이스 컨디션·select_for_update·transaction.atomic·on_commit·DRF initial(인증→권한→스로틀)·401 vs 403·Serializer 검증 순서(필드→validate_x→validate)·perform_create save(owner)·IDOR와 get_queryset 필터·has_object_permission 한계·SerializerMethodField N+1·ModelViewSet·Router·get_serializer_class·UniqueValidator 레이스·DB 유니크 제약"
-  },
-  {
-   "day": 57,
-   "week": 12,
-   "track": "면접 대비",
-   "file": "day-057.md",
-   "title": "DB·네트워크·OS 총정리 — Goals 서비스 밑바닥을 답변으로 묶는 날",
-   "cs": "면접용: 인덱스=정렬된 목차·이진 탐색 log n·B-tree 3~4단계·복합 인덱스 leftmost prefix·같다 조건→정렬 컬럼 순서·Meta.indexes·explain()·Seq Scan vs Index Scan·커버링 인덱스·부분 인덱스 condition·카디널리티·쓰기 비용·격리 수준(READ COMMITTED·REPEATABLE READ·SERIALIZABLE)·Dirty/Non-repeatable/Phantom read·write skew·MVCC·VACUUM·PostgreSQL vs InnoDB 기본값·직렬화 실패 재시도·DNS·TCP 3-way 핸드셰이크·TLS 1.2 vs 1.3 RTT·0-RTT replay·HTTP/1.1 vs 2(멀티플렉싱·HOL) vs 3(QUIC/UDP)·keep-alive·requests.Session 연결 풀·TIME_WAIT·TLS termination·SECURE_PROXY_SSL_HEADER·프로세스 vs 스레드·메모리 공유·컨텍스트 스위치·Gunicorn 워커 (2×CPU)+1·--threads·fork Copy-on-Write·--preload·Node cluster·libuv 스레드 풀·worker_threads·선점형 vs 협력형·Lock·Semaphore·데드락·IPC·전역 변수 상태 금지"
-  },
-  {
-   "day": 58,
-   "week": 12,
-   "track": "면접 대비",
-   "file": "day-058.md",
-   "title": "코딩테스트 모의 — Goals 데이터로 해시·투 포인터·힙",
-   "cs": "면접용: 풀이 루틴(무식한 풀이→병목→패턴)·Two Sum O(n²)→O(n)·dict 평균 O(1)/최악 O(n)·hashable·시간↔공간 트레이드오프·정렬+투 포인터·슬라이딩 윈도우 O(n·k)→O(n)·가변 윈도우·음수 시 누적합+해시·heapq 최소 힙·nlargest·크기 k 힙 O(n log k)·heapify O(n)·스트림 top-k·Counter.most_common·JS Map/Set·JS 내장 힙 없음"
-  },
-  {
-   "day": 59,
-   "week": 12,
-   "track": "면접 대비",
-   "file": "day-059.md",
-   "title": "모의 면접·이력서 리뷰 — Goals 프로젝트를 2분 안에 설득하는 날",
-   "cs": "면접용: 이력서 bullet 공식(행동+기술+측정한 결과)·측정한 숫자만·bullet=면접 질문 목록·1페이지·README 링크·ATS 키워드·Node 경험 번역(Sequelize include↔select_related)·STAR 2분(약 600자)·행동이 절반·'제가' 주어·꼬리질문 사다리 4칸·트레이드오프 먼저 말하기·실패담 원인→수정→교훈·모를 때 인정→아는 것 연결→추론 표시·Signal.send 동기 호출·라이브 코딩 think-aloud·힌트 활용·역질문(코드 리뷰·팀의 기술 문제·첫 3개월)·평가표(기술 깊이·문제 해결·소통·협업)·'왜 Django?'·'가장 아쉬운 점'"
-  }
- ],
- "quizzes": [
-  {
-   "week": 1,
-   "file": "quiz-week-01.md",
-   "title": "1주차 퀴즈 · Python 기초"
-  },
-  {
-   "week": 2,
-   "file": "quiz-week-02.md",
-   "title": "2주차 퀴즈 · Goals 앱 만들기 (Day 7~12)"
-  },
-  {
-   "week": 3,
-   "file": "quiz-week-03.md",
-   "title": "3주차 퀴즈 · Django 코어·Forms·인증·Admin (Day 13~19)"
-  },
-  {
-   "week": 4,
-   "file": "quiz-week-04.md",
-   "title": "4주차 퀴즈 · 미들웨어·DRF API (Day 20~24)"
-  },
-  {
-   "week": 5,
-   "file": "quiz-week-05.md",
-   "title": "5주차 퀴즈 · API 버저닝·ORM 최적화·테스트 기초 (Day 25~31)"
-  },
-  {
-   "week": 6,
-   "file": "quiz-week-06.md",
-   "title": "6주차 퀴즈 · 테스트·캐시·Celery (Day 32~38)"
-  },
-  {
-   "week": 7,
-   "file": "quiz-week-07.md",
-   "title": "7주차 퀴즈 · async·배포·ERD 설계 (Day 39~45)"
-  },
-  {
-   "week": 8,
-   "file": "quiz-week-08.md",
-   "title": "8주차 퀴즈 · API 다듬기·성능·보안·확장·이벤트 (Day 46~52)"
-  },
-  {
-   "week": 9,
-   "file": "quiz-week-09.md",
-   "title": "9주차 퀴즈 · 설계 실습·면접 총정리 (Day 53~59)"
-  }
- ],
- "exams": [
-  {
-   "id": "2026-11",
-   "file": "exam-2026-11.md",
-   "title": "11월 월간 시험 · Day 1–25",
-   "date": "2026-11-07",
-   "days": "1-25"
-  }
- ]
+  "lessons": [
+    {
+      "day": 1,
+      "week": 1,
+      "file": "day-001.md",
+      "title": "Django 설치 + Goals 앱 뼈대 + Python 최소 문법",
+      "track": "Goals Kickoff",
+      "cs": "면접용: venv·객체 모델은 접기"
+    },
+    {
+      "day": 2,
+      "week": 1,
+      "file": "day-002.md",
+      "title": "컬렉션: list/dict/set/tuple, 컴프리헨션",
+      "track": "Python 기초",
+      "cs": "배열·해시테이블 내부와 복잡도"
+    },
+    {
+      "day": 3,
+      "week": 1,
+      "file": "day-003.md",
+      "title": "함수·스코프·클로저, *args/**kwargs",
+      "track": "Python 기초",
+      "cs": "콜 스택·활성화 레코드와 클로저"
+    },
+    {
+      "day": 4,
+      "week": 1,
+      "file": "day-004.md",
+      "title": "클래스·던더 메서드·데이터클래스",
+      "track": "Python 기초",
+      "cs": "속성 탐색·__dict__ vs __slots__·C3 MRO"
+    },
+    {
+      "day": 5,
+      "week": 1,
+      "file": "day-005.md",
+      "title": "모듈/패키지·예외·파일 I/O + CS: 해시테이블 내부",
+      "track": "Python 기초",
+      "cs": "해시테이블 내부(충돌·부하율·amortized O(1))"
+    },
+    {
+      "day": 6,
+      "week": 2,
+      "file": "day-006.md",
+      "title": "이터레이터·제너레이터·yield from",
+      "track": "Python 심화",
+      "cs": "지연 평가·이터레이터 프로토콜"
+    },
+    {
+      "day": 7,
+      "week": 2,
+      "file": "day-007.md",
+      "title": "Goal 모델 + 추가/수정 Form",
+      "track": "Goals 앱",
+      "cs": "면접용: 마이그레이션 상태·폼 검증 순서·PRG/CSRF"
+    },
+    {
+      "day": 8,
+      "week": 2,
+      "file": "day-008.md",
+      "title": "템플릿 상속·대시보드 UI",
+      "track": "Goals 앱",
+      "cs": "면접용: 템플릿 컴파일·autoescape/XSS·block.super"
+    },
+    {
+      "day": 9,
+      "week": 2,
+      "file": "day-009.md",
+      "title": "로그인: 내 Goals만 보기",
+      "track": "Goals 앱",
+      "cs": "면접용: 세션 인증·비밀번호 해시·IDOR"
+    },
+    {
+      "day": 10,
+      "week": 2,
+      "file": "day-010.md",
+      "title": "간단 배포 맛보기 + 1·2주 회고",
+      "track": "Goals 앱",
+      "cs": "면접용: WSGI·DEBUG/SECRET_KEY·프록시 뒤 CSRF"
+    },
+    {
+      "day": 11,
+      "week": 3,
+      "file": "day-011.md",
+      "title": "요청 생명주기·settings 정리",
+      "track": "Goals 앱",
+      "cs": "면접용: HTTP/TCP·미들웨어 순서·settings 로딩"
+    },
+    {
+      "day": 12,
+      "week": 3,
+      "file": "day-012.md",
+      "title": "모델 관계: 태그(M2M)·체크인(FK)",
+      "track": "Goals 앱",
+      "cs": "면접용: on_delete·중간 테이블·through·N+1"
+    },
+    {
+      "day": 13,
+      "week": 3,
+      "file": "day-013.md",
+      "title": "마이그레이션 깊게: 데이터 옮기기·충돌 해결",
+      "track": "Goals 앱",
+      "cs": "면접용: 마이그레이션 그래프·expand/contract·--fake/squash"
+    },
+    {
+      "day": 14,
+      "week": 3,
+      "file": "day-014.md",
+      "title": "ORM으로 통계: QuerySet·F/Q·annotate",
+      "track": "Goals 앱",
+      "cs": "면접용: lazy 평가·경쟁 조건·GROUP BY/HAVING·JOIN 부풀림"
+    },
+    {
+      "day": 15,
+      "week": 3,
+      "file": "day-015.md",
+      "title": "URL 정리와 FBV vs CBV·제네릭 뷰",
+      "track": "Goals 앱",
+      "cs": "면접용: as_view·dispatch·Mixin 순서(MRO)·reverse_lazy"
+    },
+    {
+      "day": 16,
+      "week": 4,
+      "file": "day-016.md",
+      "title": "템플릿 심화: 커스텀 필터·태그와 컨텍스트 프로세서",
+      "track": "Goals 앱",
+      "cs": "면접용: 게으른 컨텍스트 값·mark_safe/format_html·DB 정규화(1NF~3NF)"
+    },
+    {
+      "day": 17,
+      "week": 4,
+      "file": "day-017.md",
+      "title": "Forms 검증 심화: clean 순서·add_error·3겹 방어",
+      "track": "Goals 앱",
+      "cs": "면접용: 검증 파이프라인·경쟁 조건(TOCTOU)·IntegrityError 처리"
+    },
+    {
+      "day": 18,
+      "week": 4,
+      "file": "day-018.md",
+      "title": "커스텀 User·권한·세션: 로그인은 어디에 저장될까",
+      "track": "Goals 앱",
+      "cs": "면접용: AbstractUser vs AbstractBaseUser·객체 권한·세션 고정·세션 vs JWT"
+    },
+    {
+      "day": 19,
+      "week": 4,
+      "file": "day-019.md",
+      "title": "Admin 커스터마이징: 목록·인라인·액션과 권한",
+      "track": "Goals 앱",
+      "cs": "면접용: Admin N+1(list_select_related)·raw_id/autocomplete·update()의 함정·Admin 보안"
+    },
+    {
+      "day": 20,
+      "week": 4,
+      "file": "day-020.md",
+      "title": "미들웨어·시그널: 모든 요청에 끼어들기, 그리고 언제 참을까",
+      "track": "Goals 앱",
+      "cs": "면접용: 미들웨어 순서·process_view·시그널의 숨은 제어 흐름·transaction.on_commit"
+    },
+    {
+      "day": 21,
+      "week": 5,
+      "file": "day-021.md",
+      "title": "DRF Serializer 심화: 중첩 응답과 검증",
+      "track": "Goals API",
+      "cs": "면접용: 중첩 쓰기·N+1·partial 검증·Mass Assignment·DRF가 clean()을 안 부르는 이유"
+    },
+    {
+      "day": 22,
+      "week": 5,
+      "file": "day-022.md",
+      "title": "APIView·ViewSet·Router: Goals API 열기",
+      "track": "Goals API",
+      "cs": "면접용: get_queryset과 IDOR·404 vs 403·믹스인 조합·@action과 get_object·ViewSet을 피할 때"
+    },
+    {
+      "day": 23,
+      "week": 5,
+      "file": "day-023.md",
+      "title": "인증: Session·Token·JWT로 \"누구세요?\" 답하기",
+      "track": "Goals API",
+      "cs": "면접용: 인증 vs 권한·CSRF·JWT 구조와 서명·폐기·블랙리스트·토큰 저장 위치·alg none"
+    },
+    {
+      "day": 24,
+      "week": 5,
+      "track": "Goals API",
+      "file": "day-024.md",
+      "title": "권한·Throttling·Pagination·Filtering: 해도 돼? 그리고 얼마나?",
+      "cs": "면접용: 객체 권한과 목록 보안·401 vs 403·스로틀 공유 캐시·OFFSET vs Cursor·COUNT 비용"
+    },
+    {
+      "day": 25,
+      "week": 5,
+      "file": "day-025.md",
+      "title": "API 버저닝·OpenAPI: 앱이 바뀌어도 옛 클라이언트가 안 깨지게",
+      "track": "Goals API",
+      "cs": "면접용: URL/헤더/쿼리 버저닝 트레이드오프·폐기 전략·OpenAPI docs-as-code·스키마 diff"
+    },
+    {
+      "day": 26,
+      "week": 6,
+      "file": "day-026.md",
+      "title": "N+1: select_related / prefetch_related",
+      "track": "ORM 최적화",
+      "cs": "면접용: JOIN 부풀림·Prefetch/to_attr·assertNumQueries·only/defer"
+    },
+    {
+      "day": 27,
+      "week": 6,
+      "file": "day-027.md",
+      "title": "인덱스와 EXPLAIN: 왜 이 쿼리가 느린지 읽는 법",
+      "track": "ORM 최적화",
+      "cs": "면접용: 인덱스 비용·선택도·leftmost prefix·커버링/부분 인덱스·EXPLAIN ANALYZE"
+    },
+    {
+      "day": 28,
+      "week": 6,
+      "file": "day-028.md",
+      "title": "트랜잭션·atomic·select_for_update: 함께 저장되거나 함께 취소되게",
+      "track": "ORM 최적화",
+      "cs": "면접용: ACID·WAL·SAVEPOINT·on_commit·비관적/낙관적 락·유니크 제약"
+    },
+    {
+      "day": 29,
+      "week": 6,
+      "file": "day-029.md",
+      "title": "격리수준·락·데드락: 동시에 일하는 트랜잭션끼리의 규칙",
+      "track": "ORM 최적화",
+      "cs": "면접용: MVCC·DB별 기본 격리수준·SSI 재시도·write skew·gap lock·Coffman 4조건"
+    },
+    {
+      "day": 30,
+      "week": 6,
+      "file": "day-030.md",
+      "title": "raw SQL·집계·bulk 연산: 많이, 빠르게, 안전하게",
+      "track": "ORM 최적화",
+      "cs": "면접용: annotate JOIN 부풀림·HAVING·bulk PK 반환·upsert·SQL 인젝션·식별자 화이트리스트"
+    },
+    {
+      "day": 31,
+      "week": 7,
+      "file": "day-031.md",
+      "title": "pytest·pytest-django 기초: 고칠 때마다 자동으로 확인하기",
+      "track": "테스트",
+      "cs": "면접용: assert rewriting·테스트 DB와 롤백 격리·transaction=True·on_commit 테스트·client vs RequestFactory·AAA"
+    },
+    {
+      "day": 32,
+      "week": 7,
+      "file": "day-032.md",
+      "title": "fixture·factory_boy: 테스트 준비물을 재사용하기",
+      "track": "테스트",
+      "cs": "면접용: fixture 실행·정리 순서(LIFO)·scope와 ScopeMismatch·autouse·build vs create·JSON fixture vs factory"
+    },
+    {
+      "day": 33,
+      "week": 7,
+      "file": "day-033.md",
+      "title": "API 테스트·모킹: 진짜 요청처럼, 가짜 외부 서비스로",
+      "track": "테스트",
+      "cs": "면접용: r.data vs r.json·force_authenticate vs credentials·401 vs 403·patch 위치·autospec·과한 모킹·on_commit 캡처"
+    },
+    {
+      "day": 34,
+      "week": 7,
+      "file": "day-034.md",
+      "title": "통합테스트·커버리지·CI: 테스트가 알아서 돌게",
+      "track": "테스트",
+      "cs": "면접용: 테스트 피라미드·flaky test·브랜치 커버리지·100%의 함정·뮤테이션 테스트·CI Postgres·makemigrations --check·브랜치 보호"
+    },
+    {
+      "day": 35,
+      "week": 7,
+      "file": "day-035.md",
+      "title": "TDD 실습 + 코딩테스트 맛보기: 테스트 먼저 쓰기",
+      "track": "테스트",
+      "cs": "면접용: Red-Green-Refactor·의존성 주입과 시간 고정(freezegun)·localdate·최장 연속 수열 O(n)·분할 상환 분석·시간/공간 맞바꿈"
+    },
+    {
+      "day": 36,
+      "week": 8,
+      "file": "day-036.md",
+      "title": "Redis·캐시 전략: 무거운 계산은 한 번만",
+      "track": "성능·인프라",
+      "cs": "면접용: cache-aside·write-through/back·TTL·on_commit 무효화·캐시 스탬피드·지터·관통·버전 키·cache_page 함정·Redis 원자성/LRU"
+    },
+    {
+      "day": 37,
+      "week": 8,
+      "file": "day-037.md",
+      "title": "Celery 아키텍처·브로커: 오래 걸리는 일은 뒤로",
+      "track": "성능·인프라",
+      "cs": "면접용: 작업 큐·프로듀서/브로커/워커/결과저장소·AsyncResult·ID만 넘기기·on_commit·early ack vs acks_late·at-least-once·prefetch·visibility timeout·Redis vs RabbitMQ"
+    },
+    {
+      "day": 38,
+      "week": 8,
+      "file": "day-038.md",
+      "title": "재시도·멱등성·beat: 실패해도, 두 번 돌아도, 정해진 시간에",
+      "track": "성능·인프라",
+      "cs": "면접용: 일시적 오류·지수 백오프·지터·thundering herd·max_retries 세는 법·멱등성·원자적 깃발(조건부 update/SET NX)·멱등 키·exactly-once 불가·아웃박스·beat 단일 실행·fan-out·expires"
+    },
+    {
+      "day": 39,
+      "week": 8,
+      "file": "day-039.md",
+      "title": "async views·Channels 개요: 기다림은 겹치고, 화면은 실시간으로",
+      "track": "성능·인프라",
+      "cs": "면접용: WSGI vs ASGI·이벤트 루프·gather/Promise.all·블로킹 함정·SynchronousOnlyOperation·async ORM(aget/async for)·sync_to_async/async_to_sync·thread_sensitive·동시성 vs 병렬성·WebSocket·consumer/group/channel layer·유실(at-most-once)·CSWSH·SSE/폴링"
+    },
+    {
+      "day": 40,
+      "week": 9,
+      "file": "day-040.md",
+      "title": "WSGI/ASGI·gunicorn 워커: runserver를 졸업하는 날",
+      "track": "성능·인프라",
+      "cs": "면접용: PEP 3333·callable·environ/start_response·WSGI 미들웨어·ASGI scope/receive/send·pre-fork·마스터/워커·2×코어+1·메모리 상한·GIL·preload/copy-on-write·HUP 무중단·sync/gthread/gevent/uvicorn 워커·timeout→502·max_requests·slow client·DB 연결 수"
+    },
+    {
+      "day": 41,
+      "week": 9,
+      "file": "day-041.md",
+      "title": "nginx·정적 파일: gunicorn 앞에 문지기를 세우는 날",
+      "track": "성능·인프라",
+      "cs": "면접용: 리버스 프록시·slow client·요청/응답 버퍼링·이벤트 루프(epoll)·X-Forwarded-For/Proto/Host·SECURE_PROXY_SSL_HEADER·TLS 종료·502 vs 504·collectstatic·STATIC_ROOT·alias vs root·ManifestStaticFilesStorage·캐시 버스팅·immutable·WhiteNoise·MEDIA_ROOT·client_max_body_size(413)·X-Accel-Redirect·internal·업로드 XSS·presigned URL"
+    },
+    {
+      "day": 42,
+      "week": 9,
+      "track": "성능·인프라",
+      "file": "day-042.md",
+      "title": "Docker·멀티스테이지·compose: Goals를 상자에 담는 날",
+      "cs": "면접용: 이미지 vs 컨테이너·레이어 캐시·줄 순서·.dockerignore·멀티스테이지·wheel·slim vs alpine(musl)·non-root USER·컨테이너 vs VM·namespace/cgroups·overlayfs·PID 1·exec form·SIGTERM·compose 네트워크·서비스 이름 DNS·depends_on vs healthcheck·named volume vs bind mount·migrate 일회성 작업·비밀값 주입·포트 노출"
+    },
+    {
+      "day": 43,
+      "week": 9,
+      "track": "성능·인프라",
+      "file": "day-043.md",
+      "title": "환경변수·보안·로깅: Goals를 운영 모드로 바꾸는 날",
+      "cs": "면접용: 12-Factor 설정·환경변수 문자열 함정·fail fast·SECRET_KEY 용도·SECRET_KEY_FALLBACKS·secrets 파일 마운트·DEBUG 정보 노출·ALLOWED_HOSTS·Host 헤더/재설정 링크 중독·check --deploy·SECURE_SSL_REDIRECT·쿠키 Secure·HSTS·리다이렉트 루프·CSRF_TRUSTED_ORIGINS·nosniff·X-Frame-Options·CSP·로그 레벨·구조화 로그·stdout·LOGGING dictConfig·요청 ID·contextvars·PII 마스킹·Sentry·RED 지표·healthz·liveness vs readiness·증상 기반 알림·SLO"
+    },
+    {
+      "day": 44,
+      "week": 9,
+      "track": "성능·인프라",
+      "file": "day-044.md",
+      "title": "클라우드 배포: Goals를 인터넷에 올리는 날",
+      "cs": "면접용: IaaS vs PaaS vs 컨테이너 서비스·0.0.0.0 바인딩·fly.toml·secrets·DATABASE_URL·CONN_MAX_AGE·연결 수 한계·PgBouncer·CONN_HEALTH_CHECKS·release 단계 migrate·동시 migrate 금지·두 버전 공존·expand/contract·AddIndexConcurrently·lock_timeout·DNS CNAME·Let's Encrypt·헬스체크 grace_period·롤링/블루그린/카나리·롤백(불변 이미지)·graceful shutdown·Cloudflare Flexible 리다이렉트 루프·L4 vs L7 헬스체크·AWS 구성(ALB·ECS Fargate·RDS·S3·Secrets Manager)"
+    },
+    {
+      "day": 45,
+      "week": 10,
+      "track": "포트폴리오",
+      "file": "day-045.md",
+      "title": "요구사항·ERD 재설계: Goals 설계도를 다시 그리는 날",
+      "cs": "면접용: 유저 스토리→엔티티·기능/비기능 요구사항·Crow's foot 카디널리티·사용자 시간대 날짜(시각은 UTC)·관계 승격(through 모델)·UniqueConstraint로 중복 방지·부분 유일 인덱스(owner 1명)·복합 PK vs 대리 키·정수 id vs UUIDv4/v7·열거 공격·정규화 1NF~BCNF·갱신 이상·비정규화 조건·F() 원자 갱신·CheckConstraint·on_delete CASCADE/PROTECT/SET_NULL·소프트 삭제 함정·filter 후 annotate JOIN 재사용·1:N→N:M 무중단 마이그레이션·apps.get_model"
+    },
+    {
+      "day": 46,
+      "week": 10,
+      "track": "포트폴리오",
+      "file": "day-046.md",
+      "title": "핵심 API·화면 다듬기: 함께하는 목표를 실제로 돌리는 날",
+      "cs": "면접용: get_queryset 범위 제한 vs has_object_permission·목록/생성엔 object 권한 없음·404로 존재 숨기기·BOLA/IDOR(OWASP API 1위)·Subquery로 my_role 붙이기·secrets vs random·token_urlsafe·default=함수·초대 토큰 해시 저장·compare_digest·TimestampSigner·get_or_create 경쟁과 UniqueConstraint·201 vs 200·update_or_create 멱등·서버가 정하는 날짜·Mass Assignment·화면 친화 응답·에러 모양 통일·Idempotency-Key·PUT vs POST 멱등·RFC 9457·localdate와 시간대·낙관적 UI"
+    },
+    {
+      "day": 47,
+      "week": 10,
+      "track": "포트폴리오",
+      "file": "day-047.md",
+      "title": "성능 튜닝·부하테스트: Goals를 일부러 두드려 보는 날",
+      "cs": "면접용: 평균의 함정·p50/p95/p99·SLO(RPS와 함께)·꼬리 지연 증폭(fan-out)·백분위수는 평균 불가·히스토그램·coordinated omission·Locust HttpUser·@task 가중치·wait_time·램프업·리틀의 법칙·무릎(knee)·포화·load/stress/spike/soak·DEBUG=False·운영 수준 데이터·open vs closed 모델·워커 수 산정·측정→가설→하나만 고치기→재측정·django_assert_num_queries·debug-toolbar/silk·annotate+Subquery·JOIN 합계 부풀림·Prefetch+select_related·암달의 법칙·py-spy·pg_stat_statements·EXPLAIN ANALYZE·복합 인덱스 순서·캐시는 마지막"
+    },
+    {
+      "day": 48,
+      "week": 10,
+      "track": "포트폴리오",
+      "file": "day-048.md",
+      "title": "보안 점검(OWASP): Goals를 공격자 눈으로 훑는 날",
+      "cs": "면접용: 공격 표면 목록·OWASP Top 10:2025(A01 접근 통제·A02 설정 오류·A03 공급망·A05 인젝션·A07 인증 실패·A09 로깅)·API Top 10(BOLA·BOPLA·무제한 자원 소비·SSRF)·check --deploy·pip-audit·bandit·버전 문자열 비교 함정·해시 고정·SQL 인젝션 raw/extra vs 파라미터·식별자 화이트리스트·Trunc CVE-2022-34265·저장형/반사형/DOM XSS·autoescape·mark_safe vs format_html·|safe·json_script·nh3 정화·CSP(SECURE_CSP)·CORS credentials·ScopedRateThrottle·계정 기준 throttle·NUM_PROXIES와 X-Forwarded-For 위조·프록시 뒤 REMOTE_ADDR·Redis 카운터·PBKDF2/Argon2 해시 업그레이드·계정 열거·잠금 DoS·토큰은 URL 말고 본문·로그 마스킹 Filter·세션 CSRF vs 토큰 헤더·localStorage XSS vs httpOnly 쿠키·fail open(A10)"
+    },
+    {
+      "day": 49,
+      "week": 10,
+      "track": "포트폴리오",
+      "file": "day-049.md",
+      "title": "회고·README·포트폴리오화: Goals를 3분 안에 설득하는 날",
+      "cs": "면접용: README는 소개 페이지(무엇·왜→그림→숫자→실행)·면접관의 저장소 읽는 순서·커밋 로그·mermaid 아키텍처·ERD와 제약 한 줄·CI 배지·결과 칸(p95·RPS·쿼리 수·OWASP 점검)·Known limitations·히스토리 속 비밀 폐기·gitleaks·한 명령 실행(Makefile·docker compose)·.env.example와 env_file 누락·fail fast·package.json scripts vs Makefile·pyproject.toml·잠금 파일·멱등 seed(get_or_create)·DEBUG 가드·ADR(맥락·결정·결과·포기한 것)·Superseded·Nygard/MADR·트레이드오프·KPT 회고·STAR·전후 숫자·감소율 vs 배수·1분/3분 피치·꼬리 질문(어떻게 쟀나)·'제가'로 말하기·세션 vs JWT 선택 답변 틀"
+    },
+    {
+      "day": 50,
+      "week": 11,
+      "track": "시스템 디자인",
+      "file": "day-050.md",
+      "title": "확장성: 수평/수직·무상태: Goals 서버를 3대로 늘리는 날",
+      "cs": "면접용: 수직(scale up) vs 수평(scale out)·천장과 SPOF·로드 밸런서(라운드 로빈·최소 연결·해시)·L4 vs L7·헬스 체크 liveness/readiness·오토스케일·graceful shutdown·gunicorn 워커 vs 서버 대수·PM2 cluster·무상태 서버·세션 db/cached_db/signed_cookies·express-session MemoryStore·업로드는 오브젝트 스토리지(django-storages·STORAGES)·LocMemCache 무효화 함정·앱 안 스케줄러 N번 실행·beat replicas=1·스티키 세션의 단점·12-Factor(무상태 프로세스·동시성·폐기 가능성·로그 stdout)·숨은 상태(전역 카운터·locmem throttle·SECRET_KEY 불일치)·JWT와 상태·max_connections=워커×스레드×대수·CONN_MAX_AGE 양면·CONN_HEALTH_CHECKS·psycopg 3 풀·PgBouncer 트랜잭션 모드 제약·암달의 법칙·리틀의 법칙으로 연결 수 추정·읽기 복제본"
+    },
+    {
+      "day": 51,
+      "week": 11,
+      "track": "시스템 디자인",
+      "file": "day-051.md",
+      "title": "DB 복제·샤딩·읽기 분산: Goals의 DB를 나눠 드는 날",
+      "cs": "면접용: primary/replica·WAL 스트리밍 복제·동기 vs 비동기 vs semi-sync(synchronous_commit)·복제 지연(replication lag)·pg_stat_replication replay_lag·failover·promote·split-brain·fencing·Patroni·RDS Multi-AZ·CAP·PACELC·DATABASE_ROUTERS(db_for_read·db_for_write·allow_relation·allow_migrate)·using()·Sequelize replication·read-your-writes·sticky-after-write(쿠키+미들웨어+contextvars·AsyncLocalStorage)·트랜잭션 안 읽기 함정·select_for_update는 primary·단조 읽기(monotonic reads)·TEST MIRROR·LSN 기반 읽기(pg_last_wal_replay_lsn)·샤딩·샤드 키(owner_id)·해시/범위/디렉터리 샤딩·mod N 재분배 75%·일관된 해싱·가상 노드·논리 샤드(Instagram)·Snowflake·UUIDv7·샤드 간 JOIN·트랜잭션·집계·뜨거운 샤드·파티셔닝(PARTITION BY RANGE)·수직 분할·Citus·Vitess·확장 순서(쿼리→캐시→replica→파티셔닝→샤딩)"
+    },
+    {
+      "day": 52,
+      "week": 11,
+      "track": "시스템 디자인",
+      "file": "day-052.md",
+      "title": "메시지 큐·이벤트 기반: Goals 체크인을 이벤트로 흘리는 날",
+      "cs": "면접용: 작업 큐(명령·경쟁 소비) vs 이벤트(사실·pub/sub·fan-out)·결합도·장애 격리·부하 평탄화·EventEmitter vs Django Signal(동기·프로세스 내)·Redis Streams(XADD·XREADGROUP·XACK·소비자 그룹·XPENDING·XAUTOCLAIM·MAXLEN)·RabbitMQ vs Kafka vs Redis Streams·로그형 보존·재생·offset·얇은 vs 두꺼운 이벤트(event-carried state transfer)·스키마 버전·at-most/at-least/exactly-once·Kafka EOS의 한계·ack는 처리 뒤·멱등 소비자(ProcessedEvent 유일 제약·IntegrityError)·조회 후 처리 경쟁·순서는 파티션 안에서만·파티션 키·crc32 vs hash() PYTHONHASHSEED·독 메시지·DLQ·consumer lag·이중 쓰기 문제·유령 이벤트·on_commit의 유실·트랜잭셔널 아웃박스·릴레이·select_for_update(skip_locked)·CDC(Debezium·WAL 논리 복제)·2PC·결과적 일관성·상관 id·이벤트 소싱·CQRS"
+    },
+    {
+      "day": 53,
+      "week": 11,
+      "track": "시스템 디자인",
+      "file": "day-053.md",
+      "title": "설계 실습: URL 단축기 — Goals 공유 링크를 짧게 만드는 날",
+      "cs": "면접용: 요구사항(기능/비기능)·봉투 뒷면 계산·읽기:쓰기 100:1·피크 rps·저장 용량·base62·62^7 코드 공간·id→base62 vs 해시 자르기 vs 랜덤·열거 공격·secrets vs random·유일 제약+IntegrityError 재시도·atomic 세이브포인트·생일 문제·Hashids/Sqids·Feistel·범위 할당·Snowflake·KGS(SKIP LOCKED)·301 vs 302 vs 307/308·브라우저 캐시·cache-aside·negative caching·블룸 필터·핫 키·2단 캐시·CDN·클릭 이벤트 배치 집계·핫 로우 락 경합·HyperLogLog·code 기준 샤딩·보조 인덱스·피싱·open redirect·get_or_create 경쟁 조건"
+    },
+    {
+      "day": 54,
+      "week": 11,
+      "track": "시스템 디자인",
+      "file": "day-054.md",
+      "title": "설계 실습: 피드/알림 — 친구의 달성 소식을 내 피드에 띄우는 날",
+      "cs": "면접용: 요구사항·규모 추정·팬아웃(쓰기 증폭 200배)·fan-out on write(푸시) vs on read(풀)·셀럽 문제·하이브리드·비활성 사용자 lazy 재구성·heapq.merge k-way 병합 O(n log k)·bulk_create batch_size·on_commit+Celery·Redis Sorted Set 인박스(ZADD·ZREVRANGE·ZREMRANGEBYRANK)·id만 저장·삭제/언팔/차단 읽기 필터·(created,id) 정렬·Snowflake·랭킹 2단계·owner_id 샤딩·Notification 인박스·read_at 인덱스·update() 일괄 읽음·offset vs 커서 페이지네이션·DRF CursorPagination·폴링 vs SSE vs WebSocket·Django Channels·채널 레이어 pub/sub·FCM/APNs·저장 먼저 전달은 best-effort·멱등 dedup_key·묶기(aggregation)·방해 금지·토큰 정리·파티션 DROP·exactly-once 불가"
+    },
+    {
+      "day": 55,
+      "week": 12,
+      "track": "면접 대비",
+      "file": "day-055.md",
+      "title": "Python 면접 질문 총정리 — Goals를 만들며 쓴 파이썬을 답변으로 묶는 날",
+      "cs": "면접용: 변수=이름표·가변 기본 인자 함정(None sentinel)·얕은/깊은 복사(copy·deepcopy vs 스프레드·structuredClone)·is vs ==·작은 정수 캐싱·hashable·참조 카운트+세대별 GC·call by sharing·클로저 nonlocal·UnboundLocalError·데코레이터 functools.wraps·인자 받는 데코레이터 retry·이터레이터 프로토콜·제너레이터 지연 평가·islice chunked·itertools.batched·QuerySet.iterator·GIL·I/O vs CPU·ThreadPool/ProcessPool·asyncio 블로킹·Gunicorn/Celery prefork·레이스 컨디션 Lock·free-threaded 3.13+(PEP 703)·리스트 vs 튜플·dict 키 해시"
+    },
+    {
+      "day": 56,
+      "week": 12,
+      "track": "면접 대비",
+      "file": "day-056.md",
+      "title": "Django/DRF 면접 질문 총정리 — Goals의 요청 한 번을 처음부터 끝까지 설명하는 날",
+      "cs": "면접용: 요청 생명주기(WSGI/ASGI→미들웨어→URLconf→뷰→응답 역순)·미들웨어 양파 구조·get_response·process_view/process_exception·미들웨어 순서(Session→Auth)·단락(short-circuit)·QuerySet 지연 평가·결과 캐시·N+1·select_related(JOIN, FK/1:1) vs prefetch_related(IN 쿼리, M2M/역방향)·Prefetch 객체·annotate Count·distinct·exists vs bool·assertNumQueries·debug-toolbar·F() 레이스 컨디션·select_for_update·transaction.atomic·on_commit·DRF initial(인증→권한→스로틀)·401 vs 403·Serializer 검증 순서(필드→validate_x→validate)·perform_create save(owner)·IDOR와 get_queryset 필터·has_object_permission 한계·SerializerMethodField N+1·ModelViewSet·Router·get_serializer_class·UniqueValidator 레이스·DB 유니크 제약"
+    },
+    {
+      "day": 57,
+      "week": 12,
+      "track": "면접 대비",
+      "file": "day-057.md",
+      "title": "DB·네트워크·OS 총정리 — Goals 서비스 밑바닥을 답변으로 묶는 날",
+      "cs": "면접용: 인덱스=정렬된 목차·이진 탐색 log n·B-tree 3~4단계·복합 인덱스 leftmost prefix·같다 조건→정렬 컬럼 순서·Meta.indexes·explain()·Seq Scan vs Index Scan·커버링 인덱스·부분 인덱스 condition·카디널리티·쓰기 비용·격리 수준(READ COMMITTED·REPEATABLE READ·SERIALIZABLE)·Dirty/Non-repeatable/Phantom read·write skew·MVCC·VACUUM·PostgreSQL vs InnoDB 기본값·직렬화 실패 재시도·DNS·TCP 3-way 핸드셰이크·TLS 1.2 vs 1.3 RTT·0-RTT replay·HTTP/1.1 vs 2(멀티플렉싱·HOL) vs 3(QUIC/UDP)·keep-alive·requests.Session 연결 풀·TIME_WAIT·TLS termination·SECURE_PROXY_SSL_HEADER·프로세스 vs 스레드·메모리 공유·컨텍스트 스위치·Gunicorn 워커 (2×CPU)+1·--threads·fork Copy-on-Write·--preload·Node cluster·libuv 스레드 풀·worker_threads·선점형 vs 협력형·Lock·Semaphore·데드락·IPC·전역 변수 상태 금지"
+    },
+    {
+      "day": 58,
+      "week": 12,
+      "track": "면접 대비",
+      "file": "day-058.md",
+      "title": "코딩테스트 모의 — Goals 데이터로 해시·투 포인터·힙",
+      "cs": "면접용: 풀이 루틴(무식한 풀이→병목→패턴)·Two Sum O(n²)→O(n)·dict 평균 O(1)/최악 O(n)·hashable·시간↔공간 트레이드오프·정렬+투 포인터·슬라이딩 윈도우 O(n·k)→O(n)·가변 윈도우·음수 시 누적합+해시·heapq 최소 힙·nlargest·크기 k 힙 O(n log k)·heapify O(n)·스트림 top-k·Counter.most_common·JS Map/Set·JS 내장 힙 없음"
+    },
+    {
+      "day": 59,
+      "week": 12,
+      "track": "면접 대비",
+      "file": "day-059.md",
+      "title": "모의 면접·이력서 리뷰 — Goals 프로젝트를 2분 안에 설득하는 날",
+      "cs": "면접용: 이력서 bullet 공식(행동+기술+측정한 결과)·측정한 숫자만·bullet=면접 질문 목록·1페이지·README 링크·ATS 키워드·Node 경험 번역(Sequelize include↔select_related)·STAR 2분(약 600자)·행동이 절반·'제가' 주어·꼬리질문 사다리 4칸·트레이드오프 먼저 말하기·실패담 원인→수정→교훈·모를 때 인정→아는 것 연결→추론 표시·Signal.send 동기 호출·라이브 코딩 think-aloud·힌트 활용·역질문(코드 리뷰·팀의 기술 문제·첫 3개월)·평가표(기술 깊이·문제 해결·소통·협업)·'왜 Django?'·'가장 아쉬운 점'"
+    },
+    {
+      "day": 60,
+      "week": 12,
+      "track": "면접 대비",
+      "file": "day-060.md",
+      "title": "최종 회고 + 실전 모의 면접 풀세트 — 60일을 한 장으로",
+      "cs": "면접용: 요청의 여행(DNS·TCP·TLS→Nginx→Gunicorn→WSGI→미들웨어 양파·응답은 역순→URLconf→뷰·DRF 권한→ORM→DB)·병목 좁히기(request_time vs upstream_response_time·쿼리 수·explain)·ASGI·sync_to_async·45분 면접 구간(자기소개·프로젝트·CS·라이브 코딩·역질문)·구간별 셀프 채점·시스템 설계 뼈대(요구사항→QPS 계산→무상태 앱 서버→캐시·읽기 복제본·큐→트레이드오프)·비정규화 진행률 컬럼+F()·on_commit 캐시 무효화·sorted key·Timsort 안정 정렬·JS sort 문자열 비교 함정·간격 반복 1·3·7·14일"
+    }
+  ],
+  "quizzes": [
+    {
+      "week": 1,
+      "file": "quiz-week-01.md",
+      "title": "1주차 퀴즈 · Python 기초"
+    },
+    {
+      "week": 2,
+      "file": "quiz-week-02.md",
+      "title": "2주차 퀴즈 · Goals 앱 만들기 (Day 7~12)"
+    },
+    {
+      "week": 3,
+      "file": "quiz-week-03.md",
+      "title": "3주차 퀴즈 · Django 코어·Forms·인증·Admin (Day 13~19)"
+    },
+    {
+      "week": 4,
+      "file": "quiz-week-04.md",
+      "title": "4주차 퀴즈 · 미들웨어·DRF API (Day 20~24)"
+    },
+    {
+      "week": 5,
+      "file": "quiz-week-05.md",
+      "title": "5주차 퀴즈 · API 버저닝·ORM 최적화·테스트 기초 (Day 25~31)"
+    },
+    {
+      "week": 6,
+      "file": "quiz-week-06.md",
+      "title": "6주차 퀴즈 · 테스트·캐시·Celery (Day 32~38)"
+    },
+    {
+      "week": 7,
+      "file": "quiz-week-07.md",
+      "title": "7주차 퀴즈 · async·배포·ERD 설계 (Day 39~45)"
+    },
+    {
+      "week": 8,
+      "file": "quiz-week-08.md",
+      "title": "8주차 퀴즈 · API 다듬기·성능·보안·확장·이벤트 (Day 46~52)"
+    },
+    {
+      "week": 9,
+      "file": "quiz-week-09.md",
+      "title": "9주차 퀴즈 · 설계 실습·면접 총정리 (Day 53~59)"
+    }
+  ],
+  "exams": [
+    {
+      "id": "2026-11",
+      "file": "exam-2026-11.md",
+      "title": "11월 월간 시험 · Day 1–25",
+      "date": "2026-11-07",
+      "days": "1-25"
+    }
+  ]
 }
